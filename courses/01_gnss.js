@@ -11,6 +11,91 @@ window.STUDY_HUB.registerCourse({
   },
   "tabs": [
     {
+      "id": "roadmap",
+      "label": "全课脉络",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "一句话鸟瞰整门课 & 考前复习顺序",
+          "items": [
+            "**整门课只干一件事**：让地面上一台拿着便宜钟的接收机，听懂 2 万公里高空卫星广播，算出三维坐标 `(x, y, z)` 与钟差，并用双频和差分把误差从十几米压进厘米级。",
+            "**四段主线**：定规则（`01`）→ 发信号带星历（`02–04`）→ 收信列方程解算（`05–06`）→ 纠误差抓周跳做差分提精（`07–08`）。",
+            "**推荐用法**：先看下面全景图串通逻辑，再顺着 8 环阶段流查漏；背 60 分客观题去「参数对比速查 + 3D 闪卡」，抢 40 分大题去「方程与计算库 + 必画原理图SVG + 三套闭卷模拟卷」。"
+          ]
+        },
+        {
+          "type": "customHtml",
+          "title": "🗺️ GNSS 端到端全课脉络全景流程图（兼容日/夜主题，手机可横滑）",
+          "html": "<div style='overflow-x:auto;padding:4px 0;'><svg viewBox='0 0 920 430' width='100%' xmlns='http://www.w3.org/2000/svg' style='max-width:920px;min-width:640px;height:auto;display:block;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;'><defs><marker id='rmArr' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='var(--accent)'/></marker><marker id='rmArrRed' markerWidth='8' markerHeight='8' refX='7' refY='4' orient='auto'><path d='M0,0 L8,4 L0,8 Z' fill='var(--red)'/></marker></defs><rect x='4' y='4' width='912' height='422' rx='16' fill='var(--surface-2)' stroke='var(--border)' stroke-width='1.5'/><text x='460' y='34' text-anchor='middle' font-size='16' font-weight='800' fill='var(--text)'>《卫星导航定位技术应用》端到端全课脉络全景图（Ch 1 → Ch 13 + 周跳专题）</text><text x='460' y='54' text-anchor='middle' font-size='11.5' fill='var(--muted)'>主线：先定规则 (01) → 造暗号发信号带星历 (02–04) → 捕获跟踪解算坐标 (05–06) → 误差/周跳/差分压进厘米级 (07–08)</text><rect x='22' y='72' width='876' height='118' rx='12' fill='var(--accent-soft)' stroke='var(--accent-border)' stroke-width='1' stroke-dasharray='5 4'/><text x='36' y='90' font-size='11' font-weight='700' fill='var(--accent)'>前半程 · 天上发信：规则 → 扩频暗号 → 硬件合成 → 广播星历</text><rect x='36' y='100' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--accent)' stroke-width='2'/><circle cx='56' cy='120' r='11' fill='var(--accent)'/><text x='56' y='124' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>01</text><text x='74' y='124' font-size='13' font-weight='700' fill='var(--text)'>体制与时空基准</text><text x='48' y='145' font-size='11' fill='var(--text-2)'>Ch 1–3 · RNSS / 地心系</text><text x='48' y='162' font-size='10.5' fill='var(--red)' font-weight='600'>★ 跳秒 · 开普勒 · PSK/CDMA</text><line x1='228' y1='138' x2='252' y2='138' stroke='var(--accent)' stroke-width='2.2' marker-end='url(#rmArr)'/><rect x='256' y='100' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='276' cy='120' r='11' fill='var(--red)'/><text x='276' y='124' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>02</text><text x='294' y='124' font-size='13' font-weight='700' fill='var(--text)'>扩频与 PRN 码</text><text x='268' y='145' font-size='11' fill='var(--text-2)'>Ch 4 · DSSS / m序列 / Gold</text><text x='268' y='162' font-size='10.5' fill='var(--red)' font-weight='600'>★ 大题必考：移位寄存器+AND</text><line x1='448' y1='138' x2='472' y2='138' stroke='var(--accent)' stroke-width='2.2' marker-end='url(#rmArr)'/><rect x='476' y='100' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='496' cy='120' r='11' fill='var(--red)'/><text x='496' y='124' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>03</text><text x='514' y='124' font-size='13' font-weight='700' fill='var(--text)'>三段组成与信号合成</text><text x='488' y='145' font-size='11' fill='var(--text-2)'>Ch 5 · 10.23MHz / C/A &amp; P</text><text x='488' y='162' font-size='10.5' fill='var(--red)' font-weight='600'>★ 必画信号框图 · G1/G2多项式</text><line x1='668' y1='138' x2='692' y2='138' stroke='var(--accent)' stroke-width='2.2' marker-end='url(#rmArr)'/><rect x='696' y='100' width='188' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='716' cy='120' r='11' fill='var(--red)'/><text x='716' y='124' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>04</text><text x='734' y='124' font-size='13' font-weight='700' fill='var(--text)'>电文与四大 GNSS</text><text x='708' y='145' font-size='11' fill='var(--text-2)'>Ch 6 · 子帧 / RINEX / BDS</text><text x='708' y='162' font-size='10.5' fill='var(--red)' font-weight='600'>★ 前 3 式 · 时区 · 四系统对比</text><path d='M790,176 L790,206 L132,206 L132,232' fill='none' stroke='var(--accent)' stroke-width='2.4' stroke-dasharray='7 4' marker-end='url(#rmArr)'/><rect x='338' y='195' width='244' height='22' rx='11' fill='var(--surface)' stroke='var(--accent-border)' stroke-width='1.2'/><text x='460' y='210' text-anchor='middle' font-size='10.8' font-weight='700' fill='var(--accent)'>⬇ 穿过 20200 km 空间与大气到达地面接收机 ⬇</text><rect x='22' y='222' width='876' height='118' rx='12' fill='var(--red-soft)' stroke='var(--border)' stroke-width='1' stroke-dasharray='5 4'/><text x='36' y='240' font-size='11' font-weight='700' fill='var(--red)'>后半程 · 地面解算：捕获跟踪 → 观测方程 → 误差与周跳 → 差分/RTK 厘米级提精</text><rect x='36' y='250' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--accent)' stroke-width='2'/><circle cx='56' cy='270' r='11' fill='var(--accent)'/><text x='56' y='274' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>05</text><text x='74' y='274' font-size='13' font-weight='700' fill='var(--text)'>接收机捕获与跟踪</text><text x='48' y='295' font-size='11' fill='var(--text-2)'>Ch 7–8 · 2046×41 / FFT</text><text x='48' y='312' font-size='10.5' fill='var(--red)' font-weight='600'>★ DLL(E/P/L) · 先FLL后PLL</text><line x1='228' y1='288' x2='252' y2='288' stroke='var(--accent)' stroke-width='2.2' marker-end='url(#rmArr)'/><rect x='256' y='250' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='276' cy='270' r='11' fill='var(--red)'/><text x='276' y='274' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>06</text><text x='294' y='274' font-size='13' font-weight='700' fill='var(--text)'>定位方法与观测方程</text><text x='268' y='295' font-size='11' fill='var(--text-2)'>Ch 9–10 · 伪距 / 载波 / PPP</text><text x='268' y='312' font-size='10.5' fill='var(--red)' font-weight='600'>★ 必背两方程 · DOP · 多普勒</text><line x1='448' y1='288' x2='472' y2='288' stroke='var(--red)' stroke-width='2.2' marker-end='url(#rmArrRed)'/><rect x='476' y='250' width='192' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='496' cy='270' r='11' fill='var(--red)'/><text x='496' y='274' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>07</text><text x='514' y='274' font-size='13' font-weight='700' fill='var(--text)'>误差源与周跳探测</text><text x='488' y='295' font-size='11' fill='var(--text-2)'>Ch 11 + 论文 · 色散/多路径</text><text x='488' y='312' font-size='10.5' fill='var(--red)' font-weight='600'>★ 双频负号 · 四次差放大 3 倍</text><line x1='668' y1='288' x2='692' y2='288' stroke='var(--red)' stroke-width='2.2' marker-end='url(#rmArrRed)'/><rect x='696' y='250' width='188' height='76' rx='10' fill='var(--surface)' stroke='var(--red)' stroke-width='2'/><circle cx='716' cy='270' r='11' fill='var(--red)'/><text x='716' y='274' text-anchor='middle' font-size='10.5' font-weight='800' fill='#fff'>08</text><text x='734' y='274' font-size='13' font-weight='700' fill='var(--text)'>差分、单双三差与 RTK</text><text x='708' y='295' font-size='11' fill='var(--text-2)'>Ch 12–13 · Hatch / CORS</text><text x='708' y='312' font-size='10.5' fill='var(--red)' font-weight='600'>★ 消除矩阵 · VRS vs CBI</text><rect x='22' y='354' width='876' height='56' rx='10' fill='var(--surface)' stroke='var(--border)' stroke-width='1.2'/><text x='40' y='378' font-size='11.5' font-weight='700' fill='var(--text)'>精度演进阶梯：</text><rect x='138' y='364' width='146' height='22' rx='6' fill='var(--surface-3)'/><text x='211' y='379' text-anchor='middle' font-size='10.5' font-weight='600' fill='var(--text-2)'>单点伪距：10–15 m</text><text x='294' y='379' text-anchor='middle' font-size='11' fill='var(--muted)'>→</text><rect x='304' y='364' width='146' height='22' rx='6' fill='var(--amber-soft)'/><text x='377' y='379' text-anchor='middle' font-size='10.5' font-weight='700' fill='var(--amber)'>伪距差分：~3.3 m</text><text x='460' y='379' text-anchor='middle' font-size='11' fill='var(--muted)'>→</text><rect x='470' y='364' width='162' height='22' rx='6' fill='var(--accent-soft)'/><text x='551' y='379' text-anchor='middle' font-size='10.5' font-weight='700' fill='var(--accent)'>载波/PPP：dm–cm 级</text><text x='642' y='379' text-anchor='middle' font-size='11' fill='var(--muted)'>→</text><rect x='652' y='364' width='228' height='22' rx='6' fill='var(--green-soft)'/><text x='766' y='379' text-anchor='middle' font-size='10.5' font-weight='700' fill='var(--green)'>RTK / 双差固定：厘米级 (cm)</text><text x='460' y='401' text-anchor='middle' font-size='10.5' fill='var(--muted)'>红框节点 = 40 分大题与标黄真题核心重灾区｜已裁切扩展页：7.1 P1、8.2 P1（详见「🔍 防漏审计」）</text></svg></div>"
+        },
+        {
+          "type": "timeline",
+          "title": "全课 8 环因果拆解（第 1 讲 → 第 13 讲 + 周跳专题）",
+          "subtitle": "每环讲透：上一环痛点 → 为什么这样选 → 【AI白话画面】 → 考点精准锚定（严格按实考边界，未混入裁切扩展页）",
+          "steps": [
+            {
+              "step": "01",
+              "title": "确立全局规则：定位体制、时空基准与调制多址（第 1–3 讲｜1.1–3.2）",
+              "tag": "客观高频 · 地心/参心 · 跳秒 · 2+2+1+1",
+              "desc": "**承上启下**：整门课起点——定位前必须先定好“怎么测、放哪套尺子、按哪块表算、怎么装车共享频道”。 **为什么这么选**：全球用户无限且需静默接收，故舍有源 RDSS 选无源 {{RNSS}}；全球绕质心飞，故用 {{WGS-84 / CGCS2000}} 地心系（我国历史测绘用参心 P54/C80）；连续测距怕半路回拨 1 秒，故 {{GPST 归原子时不跳秒}}（GLONASST 随 UTC(SU) 同步跳秒）；微弱信号抗误码选 {{PSK}}（最佳调制），GPS 省频带选 {{CDMA}}、GLONASS 选 FDMA。 **【AI白话画面】**：天球系是墙上灯塔，地心系是插在球心跟球转的十字架，参心系是挪到脚下贴肚皮的小球壳；轨道六要素按 {{2+2+1+1}} 填快递地址，别再记成 2+2+2。",
+              "example": "红榜 `gn_1_1, gn_2_1, gn_3_1, gn_3_2, gn_3_3`｜公式 `ecefg, kepler3, clight`｜表格 `tbl-1, tbl-2`｜排雷 `2.1` P12 `atan(Y/X)` 与 `3.1` P11 `4π²/GM`｜考场常出选择/判断（参心原点、跳秒差异、摄动力排序、调制 vs 多址）。"
+            },
+            {
+              "step": "02",
+              "title": "造出抗干扰测距暗号：扩频通信与 PRN 码（第 4 讲｜4.1–4.2）",
+              "tag": "大题必考 · 移位寄存器 · Gold 码",
+              "desc": "**承上启下**：上一环确定了同频 CDMA，但信号弱到埋在热噪声里且多星互扰，必须造出既能抗干扰又能精细测时的二进制暗号。 **为什么这么选**：选 {{DSSS 直接序列扩频}} 把窄带电文摊宽抗窄带干扰；单一 10 级 m 序列互相关优选对极少，不够 30 多颗星分，故改用两优选 m 序列模 2 加组成 {{Gold 码}}（产生 `2ⁿ+1 = 1025` 个序列、周期 `1023`、互相关一致有界）；单向广播没法重传 ARQ，故差错控制主打 {{FEC 前向纠错}}（奇偶校验/汉明码/交织）。 **【AI白话画面】**：4 级寄存器像 4 个人传纸条，敲一下铃（CP）右移一格并异或塞回队首；若输出接了 {{AND 门}}，就像加了个保安，两人同时举 1 才喊 1，绝别惯性直抄末级 D4！",
+              "example": "红榜 `gn_4_1` + 课堂测试 1 综合 3｜公式 `mseq_ac`｜SVG `diag-d_dsss, diag-d_mseq, diag-d_mseq_and`｜排雷 `4.2` P24（`2ⁿ+1` 个序列）｜模拟卷 A 大题 3 / C 卷大题 2（15 拍状态表与 AND 门输出）。"
+            },
+            {
+              "step": "03",
+              "title": "搭建天地系统与信号合成：三段组成与 C/A、P 码（第 5 讲｜5.1–5.2）",
+              "tag": "TOP1 必画图 · C/A vs P · G1/G2 多项式",
+              "desc": "**承上启下**：有了扩频暗号，必须落进真实卫星与地面网里，定好轨道高度并把双频载波、双码与电文合成射频信号发射。 **为什么这么选**：避开上下两层范·艾伦辐射带，选中轨道 {{20200 km}} 窗口（6 面 55°）；P 码宽 `29.30 m` 精度高但单星周期 7 天太长难直接捕获，故配短小的 {{C/A 码（1 ms/1023 码元）}} 做快抓与过渡跳板；让 `C/A⊕D` 经 {{90° 相移}} 上 L1 正交支路、`P⊕D` 上 L1 同相与 L2，既同频不打架又为双频消电离层留接口。 **【AI白话画面】**：星上 10.23 MHz 是总节拍器，×154 出 L1、×120 出 L2、÷10 出 C/A、×1 出 P、÷204600 出 D；粗码版歪 90° 骑上 L1，密码版正骑 L1/L2，合成喇叭往外喊！",
+              "example": "红榜 `gn_5_1, gn_5_2`｜公式 `ca_poly`（`G1: 3,10`；`G2: 2,3,6,8,9,10`）｜表格 `tbl-3`｜SVG `diag-d_gps_sig, diag-d_clk_tree`｜课堂测试 1 填 1–3 与测试 2 简 1｜模拟卷 A 大题 2 / B 卷填 1–2。"
+            },
+            {
+              "step": "04",
+              "title": "把星历塞进电文与多星座演进（第 6 讲｜6.1–6.2）",
+              "tag": "帧结构 · 前 3 式 · RINEX · 四大 GNSS",
+              "desc": "**承上启下**：光测距离不够，还必须知道发射瞬间卫星在哪、星钟偏多少，因此要把星历/历书/钟差/大气参数打包进 50 bps 的 D 码里。 **为什么这么选**：实时导航等不及事后定轨，故用每 {{2 小时更新的预报星历}}（精密星历 15 分钟供后处理）；本星钟差与星历（子帧 1/2/3）每 30 s 必发保证快启动，全星座历书与电离层/UTC 塞进子帧 4/5 的 {{25 页轮播（12.5 min）}}；多星座各具绝活：GLONASS 用 FDMA/地心坐标星历（无电离层参数），Galileo 有 {{SAR 搜救 + BOC/AltBOC}}，北斗有 {{混合星座 + 短报文 + Ka 星间链路}}。 **【AI白话画面】**：导航电文像 25 章厚书，每节开头永远先喊“我是谁（`10001011`）+ 几点了（HOW 17 位）”；算 RINEX 钟差看到北京时间先减 8 小时转 GPST！",
+              "example": "红榜 `gn_6_1, gn_6_2, gn_test_2, gn_test_3`｜公式 `kepler3, boc_rx`｜表格 `tbl-0`｜排雷 `6.1` P27 与 `6.2` P14/P17/P28｜课堂测试 1 综合 1–2、测试 2 填 4+简 2（BDS D1 `36000 bit` / D2 `3 s`）｜模拟卷 B 大题 3（跨周归化 `±302400/604800`）。"
+            },
+            {
+              "step": "05",
+              "title": "地面接收机捞出信号：捕获与 DLL / FLL / PLL 跟踪（第 7–8 讲｜7.2–8.1）",
+              "tag": "2046×41 · FFT · 先 FLL 后 PLL",
+              "desc": "**承上启下**：信号落地已衰至 `-160 dBW` 且带多普勒频偏（极值 `±4.9 kHz`，搜索留余量 `±10 kHz`），接收机必须先粗找（捕获）再精锁（跟踪），才能吐出观测量和电文比特。（注：`7.1 P1`、`8.2 P1` 为审计裁切扩展页，已严格排除。） **为什么这么选**：三种捕获方式中，串行 `2046×41` 太慢，{{码相位并行（FFT）}} 仅搜 41 次最快；码环用 {{DLL}}（E/P/L 三本地码，闭合误差 `<0.5` 码元）；载波环平衡动态与精度——FLL 宽带抗动态但粗，PLL 窄带高精度但易失锁，故工程必选 {{先 FLL 拉入，频偏≤门限后切 PLL 精锁}}。 **【AI白话画面】**：捕获像盲扫电台，扫出声音立刻进跟踪：DLL 用左/中/右三只手夹码峰，`E=L` 则正居山顶；载波环像追高铁，先派快腿 FLL 追车速，再换稳手 PLL 焊相位。",
+              "example": "红榜 `gn_7_8`｜公式 `boc_rx`｜表格 `tbl-8`｜SVG `diag-d_dll, diag-d_fll_pll`｜排雷 `7.2` P8/P10（`1023` 码元不是 1024！）｜模拟卷 B 选 7/填 4/大题 4。"
+            },
+            {
+              "step": "06",
+              "title": "把观测量译成三维坐标：伪距、载波、多普勒与 PPP（第 9–10 讲｜9.1–10.2）",
+              "tag": "必背两方程 · DOP · 动静态本质",
+              "desc": "**承上启下**：环路吐出发射时刻 `t₁`、载波小数相位与频移后，这一环正式列出观测方程，联立至少 {{4 颗卫星}} 解算 `(x, y, z)` 与接收机钟差 `dτ_k`。 **为什么这么选**：{{测码伪距}}无模糊度、即开即算但仅 `10–15 m`，适合手机车载；{{载波相位}}精度 `mm–cm/dm` 级且可无码测量，但多了整周模糊度 `N` 且需外部星历；只跟 1 颗星可选多普勒（须多历元积分实时性差）；想单机不架基准站提精就上 {{PPP}}（需外部精密轨道 `<5 cm` 与钟差）。 **【AI白话画面】**：伪距是用 293 m 大粗尺量距再扣钟差/大气账本；载波是换 19 cm 游标卡尺，小数位神准但隔了几万整圈 `N` 得猜对！动静态差别不在地不动，而在模型里坐标能不能当常数。",
+              "example": "红榜 `gn_9_1, gn_9_2, gn_10_1`｜公式 `pr_time, pr, ls_dop, cp, doppler`｜闪卡 `fc34–37`｜排雷 `10.1` P3（`λ_L2=24.42 cm`）｜模拟卷 A 大题 1（必背伪距方程含三大误差 + 伪距/载波对比）。"
+            },
+            {
+              "step": "07",
+              "title": "揪出全部误差与周跳：三大误差源与高次差法（第 11 讲 + 周跳专题｜11.1–11.2 + 论文）",
+              "tag": "双频负号 · 多路径 · 四次差放大 3 倍",
+              "desc": "**承上启下**：单点裸算常偏 10–15 m，载波遇遮挡还会突然“丢圈”发生周跳；提精前必须先定量误差源并给电离层、对流层、多路径和周跳逐一开药方。 **为什么这么选**：{{电离层是色散介质}}（频率越低越坑，伪距滞后+、载波超前−），故双频组合能消一阶电离层（单频 Klobuchar 约消 75%）；{{对流层非色散}}，双频绝对消不掉，只能靠模型+避开 `<15°` 低仰角星（主坑高程）；星钟受相对论总体走快，故出厂降频 {{10.22999999545 MHz}}；多路径反射 `RHCP→LHCP`，用抑径板/极化天线/窄相关压制；周跳探测放弃纯靠经验的屏幕扫描，重点用 {{高次差法}}——四次差把周跳 `ε` 放大 3 倍成 `(+ε, −3ε, +3ε, −ε)`！ **【AI白话画面】**：高频 L1 延迟小、低频 L2 延迟大，所以 `ρ₁−ρ₂` 是负数，算正的 `dρ_ion` 必须挂负号！周跳就是闭眼漏数几阶楼梯，小数脚感没错，但总圈数差了固定整数。",
+              "example": "红榜 `gn_11_1, gn_11_2, gn_cs_1`｜公式 `ion_df`（`−1.54573(ρ₁−ρ₂)` 重大纠偏！）、`clk_eph, cycle_slip`｜表格 `tbl-4, tbl-6`｜SVG `diag-d_cycle_slip`｜课堂测试周跳真题（历元 25 `−400` 周）｜模拟卷 B 大题 1（`+250` 周）/ C 大题 1（双频计算）。"
+            },
+            {
+              "step": "08",
+              "title": "终极提精收官：差分定位、单双三差与 RTK / CORS（第 12–13 讲｜12.1–13.2）",
+              "tag": "消除矩阵 · 相关性 · VRS vs CBI",
+              "desc": "**承上启下**：单机靠模型仍压不进厘米级，最后一环架起已知精确坐标的基准站做同场减法，把共性误差一把抹平！ **为什么这么选**：四类差分阶梯递增——位置差分要同组星（`<100 km`）→ 伪距差分放宽至任意 4 星（`3.3 m`，噪声 `×√2`）→ Hatch 滤波平滑伪距但怕 {{周跳重启与 CCD 发散}} → {{载波相位差分（RTK）}} 固定模糊度直达厘米级（单频 10 km / 双频 30 km / 一般 `<15 km`）。三阶求差：{{单差消卫星钟差}}（独立方差 `×2`）→ {{双差再消接收机钟差}}（数学相关）→ {{三差再消无周跳 N}}；而 {{接收机内部噪声}} 永远消不掉。网络 RTK 中 VRS 双向高精度但受并发限制，CBI 单向海量广播（协议均为 `RTCM SC-104`）。 **【AI白话画面】**：两人并排看星，站间减一刀抹掉天上表差，星间斜减一刀抹掉手中表差，历元竖减一刀抹掉不变整圈数；唯一抹不掉的，是两台机器各自瞎抖的手震！",
+              "example": "红榜 `gn_12_13`｜公式 `hatch`｜表格 `tbl-5, tbl-8`｜SVG `diag-d_diff`｜闪卡 `fc41–42`｜标黄图 10/11 全题｜模拟卷 A 选 9–10 / C 大题 4（四类差分 + Hatch 局限 + VRS vs CBI）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "outline",
       "label": "红黑榜与标黄题",
       "icon": "🎯",
