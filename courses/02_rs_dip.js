@@ -11,6 +11,98 @@ window.STUDY_HUB.registerCourse({
   },
   "tabs": [
     {
+      "id": "roadmap",
+      "label": "全课脉络",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "整门课一句话鸟瞰 + 50 英 / 50 中通关路线",
+          "items": [
+            "**整门课到底干了啥**：把卫星拍回来的“带雾霾、会扭曲、有噪点的原始数字矩阵（DN）”，沿着 `Ch1→Ch9` 九站流水线**数字化存好 → 统计摸底 → 调色拉伸 → 辐射与几何校正 → 变换融合提指数 → 空/频域滤波 → 分割修边 → 分类并拿混淆矩阵/Kappa 验明准确率**，产出可靠专题图。",
+            "**推荐复习顺序（3 遍法）**：① 先走一遍本页 **01→09 脉络**搭骨架（30 分钟）→ ② 进 `公式与计算库` + `必画流程与模板图` 吃透 **50 分中文论述/计算**（含 HW1–HW5 与大纲 6 计算）→ ③ 进 `双语背词卡` 死磕 **50 分英文题**（30 个零容错词 + 翻转/绝对词陷阱 + 6 组 PPT 原句简答模板）。",
+            "**实考边界（严防跑偏）**：已剔除大纲未收/非 PPT 内容——`02` P66–89（纹理/GLCM）、`01` P41–60（TIFF 底层字节）、`05` P9–36（FFT 积分推导）与 P124–139（小波）、`08` P73–87（SVM/NN 截图与后处理细节）、**`Brovey` 融合（实测 9 份 PPT 出现 0 次）**。"
+          ]
+        },
+        {
+          "type": "customHtml",
+          "title": "🧭 端到端全课流水线全景图（蛇形 01 → 09，兼容日/夜主题，手机端可横滑放大看）",
+          "html": "<div style=\"overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 0;\"><svg viewBox=\"0 0 900 548\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"遥感数字图像处理全课九阶段流水线全景图\" style=\"display:block;width:100%;min-width:640px;max-width:900px;height:auto;margin:0 auto;font-family:inherit;\"><defs><marker id=\"rmArrow\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"4.5\" orient=\"auto\"><path d=\"M0,1 L8,4.5 L0,8 Z\" fill=\"var(--accent)\"/></marker><marker id=\"rmArrowMuted\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,1 L7.5,4 L0,7 Z\" fill=\"var(--muted)\"/></marker></defs><rect x=\"1\" y=\"1\" width=\"898\" height=\"546\" rx=\"14\" fill=\"var(--surface)\" stroke=\"var(--border)\" stroke-width=\"1.5\"/><text x=\"450\" y=\"31\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"800\" fill=\"var(--text)\">遥感数字图像处理（双语）全课处理流水线全景</text><text x=\"450\" y=\"52\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--muted)\">连续电磁波 → 离散 DN 矩阵 → 调色校正 → 变换融合滤波 → 分割与分类专题图（Ch1–Ch9 · 50 英 + 50 中）</text><text x=\"30\" y=\"70\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\">① 基础与数字化（Ch1–Ch3：把地球变成数字矩阵并体检）</text><text x=\"30\" y=\"214\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\">② 显示、校正与变换（Ch4–Ch6：变清楚、去误差、换视角融合）</text><text x=\"30\" y=\"358\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--accent)\">③ 滤波、分割与分类（Ch7–Ch9：去噪提边、切目标、贴标签验精度）</text><rect x=\"30\" y=\"78\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"30\" y=\"78\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"44\" y=\"106\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">01｜概论（Ch1 · 00 PDF）</text><text x=\"44\" y=\"128\" font-size=\"11.5\" fill=\"var(--text-2)\">数字图像定义 · 空间域 vs 频率域</text><text x=\"44\" y=\"146\" font-size=\"10.8\" fill=\"var(--muted)\">形态：确立空/频双操作视角</text><rect x=\"44\" y=\"156\" width=\"166\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"127\" y=\"170.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：填空原题 P101</text><path d=\"M286,132 L318,132\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"322\" y=\"78\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"322\" y=\"78\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"336\" y=\"106\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">02｜获取与存储（Ch2 · 01）</text><text x=\"336\" y=\"128\" font-size=\"11.5\" fill=\"var(--text-2)\">四大分辨率 · 采样/量化 · BSQ/BIL/BIP</text><text x=\"336\" y=\"146\" font-size=\"10.8\" fill=\"var(--muted)\">形态：生成磁盘 DN 矩阵文件</text><rect x=\"336\" y=\"156\" width=\"182\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"427\" y=\"170.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：HW1 存储 3.5MB</text><path d=\"M578,132 L610,132\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"614\" y=\"78\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"614\" y=\"78\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"628\" y=\"106\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">03｜表示与度量（Ch3 · 02）</text><text x=\"628\" y=\"128\" font-size=\"11.5\" fill=\"var(--text-2)\">统计参数 · 直方图 · 4/8 邻域</text><text x=\"628\" y=\"146\" font-size=\"10.8\" fill=\"var(--muted)\">形态：摸清亮度分布与波段冗余</text><rect x=\"628\" y=\"156\" width=\"188\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"722\" y=\"170.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：直方图多对一判断</text><path d=\"M742,186 L742,218\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"614\" y=\"222\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"614\" y=\"222\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"628\" y=\"250\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">04｜显示与拉伸（Ch4 · 03）</text><text x=\"628\" y=\"272\" font-size=\"11.5\" fill=\"var(--text-2)\">RGB/HSI · 彩合 · 2%/分段/均衡化</text><text x=\"628\" y=\"290\" font-size=\"10.8\" fill=\"var(--muted)\">形态：人眼可读高对比度影像</text><rect x=\"628\" y=\"300\" width=\"194\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"725\" y=\"314.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：HW2 均衡化/拉伸</text><path d=\"M614,276 L582,276\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"322\" y=\"222\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"322\" y=\"222\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"336\" y=\"250\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">05｜图像校正（Ch5 · 04）</text><text x=\"336\" y=\"272\" font-size=\"11.5\" fill=\"var(--text-2)\">定标/大气 3 法 · 精纠正/重采样</text><text x=\"336\" y=\"290\" font-size=\"10.8\" fill=\"var(--muted)\">形态：真实辐亮度+地图坐标图</text><rect x=\"336\" y=\"300\" width=\"198\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"435\" y=\"314.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：P107 英文简答+定标</text><path d=\"M322,276 L290,276\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"30\" y=\"222\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"30\" y=\"222\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"44\" y=\"250\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">06｜变换与融合（Ch6 · 05）</text><text x=\"44\" y=\"272\" font-size=\"11.5\" fill=\"var(--text-2)\">FFT 桥梁 · PCA/K-T · VI · HSI/PCA</text><text x=\"44\" y=\"290\" font-size=\"10.8\" fill=\"var(--muted)\">形态：频谱/指数/高低分融合图</text><rect x=\"44\" y=\"300\" width=\"198\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"143\" y=\"314.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：P108 论述 + VI 计算</text><path d=\"M158,330 L158,362\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"30\" y=\"366\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--red)\" stroke-width=\"2\"/><rect x=\"30\" y=\"366\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--red)\"/><text x=\"44\" y=\"394\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">07｜图像滤波（Ch7 · 06）</text><text x=\"44\" y=\"416\" font-size=\"11.5\" fill=\"var(--text-2)\">平滑/一二阶锐化 · 频域 4 滤波器</text><text x=\"44\" y=\"434\" font-size=\"10.8\" fill=\"var(--muted)\">形态：去噪或高反差边缘增强图</text><rect x=\"44\" y=\"444\" width=\"212\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"150\" y=\"458.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔥 全场最重：梯度/拉氏/振铃</text><path d=\"M286,420 L318,420\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"322\" y=\"366\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--accent)\" stroke-width=\"1.8\"/><rect x=\"322\" y=\"366\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--accent)\"/><text x=\"336\" y=\"394\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">08｜图像分割（Ch8 · 07）</text><text x=\"336\" y=\"416\" font-size=\"11.5\" fill=\"var(--text-2)\">阈值/梯度/生长/分水岭 · 形态学</text><text x=\"336\" y=\"434\" font-size=\"10.8\" fill=\"var(--muted)\">形态：互不相交的目标区域图</text><rect x=\"336\" y=\"444\" width=\"198\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"435\" y=\"458.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔴 必考：高空分 + 4 形态运算</text><path d=\"M578,420 L610,420\" stroke=\"var(--accent)\" stroke-width=\"2.4\" marker-end=\"url(#rmArrow)\"/><rect x=\"614\" y=\"366\" width=\"256\" height=\"108\" rx=\"11\" fill=\"var(--surface-2)\" stroke=\"var(--red)\" stroke-width=\"2\"/><rect x=\"614\" y=\"366\" width=\"256\" height=\"6\" rx=\"3\" fill=\"var(--red)\"/><text x=\"628\" y=\"394\" font-size=\"13.5\" font-weight=\"800\" fill=\"var(--text)\">09｜分类与精度（Ch9 · 08）</text><text x=\"628\" y=\"416\" font-size=\"11.5\" fill=\"var(--text-2)\">K-Means/监督4法 · 混淆矩阵</text><text x=\"628\" y=\"434\" font-size=\"10.8\" fill=\"var(--muted)\">输出：地物专题图 + OA/Kappa</text><rect x=\"628\" y=\"444\" width=\"212\" height=\"21\" rx=\"10\" fill=\"var(--red-soft)\" stroke=\"var(--red)\" stroke-width=\"1\"/><text x=\"734\" y=\"458.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--red)\">🔥 必考：HW5 / Kappa / P100</text><rect x=\"30\" y=\"492\" width=\"840\" height=\"40\" rx=\"9\" fill=\"var(--surface-2)\" stroke=\"var(--border)\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/><text x=\"48\" y=\"516\" font-size=\"11\" font-weight=\"700\" fill=\"var(--text-2)\">🎯 箭头顺序 = 真实遥感处理流向（01→02→03→04→05→06→07→08→09）</text><text x=\"852\" y=\"516\" text-anchor=\"end\" font-size=\"10.8\" fill=\"var(--muted)\">已排除/非PPT：GLCM · FFT积分 · 小波 · TIFF字节 · Brovey(0次)</text></svg></div>"
+        },
+        {
+          "type": "timeline",
+          "title": "第 1 章 → 第 9 章逐环拆解（承上启下 · 选型逻辑 · 白话原理 · 考点锚点）",
+          "subtitle": "每一步都先搞清上一环留下了什么痛点、为什么这一环要这样选，再去背对应红榜公式与英文原句",
+          "steps": [
+            {
+              "step": "01",
+              "title": "建立双重视角：概论（Ch1 · 00 Introduction-2026.pdf）",
+              "tag": "🔴 填空原题 / 空频双域",
+              "desc": "**【承上启下】**刚开课手里只是卫星照片，计算机只认离散数字，必须先确立数字图像定义并划分两大操作战场——{{空间域 (spatial domain)}}与{{频率域 (frequency domain)}}，为 Ch6 傅里叶与 Ch7 双域滤波埋伏笔。 **【为什么这么选】**局部逐点/邻域操作（拉伸、均值/中值、Sobel）选**空间域**，直觉强且快；周期条纹噪声或精准切频段必须选**频率域**，处理完须**逆变换回空间域**显示对比。 **【AI白话画面】**把影像想成一首交响乐录音：空间域是盯着波形图一格格修杂音；频率域是放进音乐软件均衡器里——低音（低频）是大背景，高音（高频）是边缘和噪点。",
+              "example": "红榜锚点：`rs_1_1`（`00 P14` / `大纲 P1` / `[录音点名 14:21, 26:58]`）｜官方全英文填空样题 `08_2026 P101`：“Image smoothing can be done in spectral domain and (spatial domain).”"
+            },
+            {
+              "step": "02",
+              "title": "把地球装进硬盘：获取与存储（Ch2 · 01_2026.pdf）",
+              "tag": "🔴 HW1 计算 / 格式对比图",
+              "desc": "**【承上启下】**确立数字化思想后，要把连续地表光信号变成硬盘文件，解决拍多细（四大分辨率）、怎么离散编码（采样+量化）、多波段怎么排（BSQ/BIL/BIP）与占多大空间。 **【为什么这么选】**高空分（`<10m`）做城市精细制图，中（`10–100m`）做土地利用，低（`>100m`）重访短用于大范围洪涝火灾监测；单独取整幅某波段选 **BSQ**（保空间连续），逐行扫描选 **BIL**，瞬间取单像元全波段光谱选 **BIP**（破空间连续）；存储换算记住 `1024` 进制与波段数陷阱（灰度 `K=1`，彩色 `K=3`，TM `K=7`）。 **【AI白话画面】**多波段影像就像红绿蓝 3 科方格练习册：{{采样}}是在地面画方格网，{{量化}}是规定格子里只能填 `0~255` 整数（级数太少会出现假轮廓）；BSQ 按科上架，BIL 按行装袋，BIP 把每个格子的三科剪下来订成小纸卷。",
+              "example": "红榜锚点：`rs_2_1`、`rs_2_2`、`f_storage`、`diag-d_formats`、`tbl-0`（`01 P4–32` / `HW1 Slide 1–2` = TM 7 波段 `3.5 MB` / `教材 P36` 辅助参数 `1/1.4` / 大纲论述 1）。注意 `03 P68` 曾有 Landsat 8 OLI 变体（审计 `G-10`），考场看清波段数！"
+            },
+            {
+              "step": "03",
+              "title": "给数字矩阵做体检：表示与度量（Ch3 · 02_2026.pdf）",
+              "tag": "🔴 直方图多对一 / 统计词拼写",
+              "desc": "**【承上启下】**数据存成整齐 DN 矩阵后，肉眼只见一张大表格，不知道整体偏暗还是偏亮、反差够不够、波段间是否重复啰嗦，必须先做“统计体检”并定义滤波要用的窗口与邻域。 **【为什么这么选】**看亮度中心用均值/中值/众数（有极端噪点时中值更稳）；看反差用方差/变差/反差；看多波段冗余度用协方差/相关系数（高度相关提示 Ch6 可做 PCA 降维）；看灰度分布定拉伸与阈值就画**直方图**。 **【AI白话画面】**把 8 位灰度图想成全年级成绩单（`0~255`）：直方图 `H(i)=ni/N` 就是分数段人数柱状图——**一幅图唯一对应一张柱状图，但打乱座位（不同图像）柱状图完全可以一模一样（{{多对一、不可逆}}）**；正前后左右 4 位同学是 4 邻域，加上对角一圈 8 位是 8 邻域。",
+              "example": "红榜锚点：`rs_3_1`、`f_hist`（`02 P12–56` / `03 P5` 课堂判断原题 / `[录音点名 28:42–29:40]`）。英文拼写重点：`Mean / Median / Mode / Moment` 与 `Variance / Variation / Contrast`。排除：`02 P66–89` 纹理/GLCM。"
+            },
+            {
+              "step": "04",
+              "title": "让暗沉数字给眼睛看清：显示与拉伸（Ch4 · 03_2026.pdf）",
+              "tag": "🔴 HW2 均衡化 / 2% 拉伸",
+              "desc": "**【承上启下】**Ch3 体检常发现原始 DN 全挤在窄窄一小段，直接上屏幕灰蒙蒙一片，而且卫星波段远超屏幕 RGB 三通道，因此必须完成“配颜色”和“拉反差”两步视觉翻译。 **【为什么这么选】**显示器发光用 **RGB**，人眼调色与 Ch6 融合用 **HSI**（把亮度 `I` 与色相/饱和度拆开不串色）；单波段赋色选**伪彩（含密度分割）**，像肉眼自然色选**真彩**（TM `321`/OLI `432`），一眼突出植被（红）和水体（深蓝黑）选**标准假彩**（TM `432`/OLI `543`）；日常掐异常飞点用 `2% 线性拉伸`，只放大某一区间用**分段线性拉伸**，自动按像元数匀开用**直方图均衡化**，镶嵌匀色对齐目标直方图用**直方图规定化（匹配）**。 **【AI白话画面】**`2%` 线性拉伸就是剪掉全班身高最矮 2% 和最高 2% 的极端值再把皮筋拉满 `0~255`；分段拉伸用三段不同弹性皮筋，把关键区间拉得最长（斜率 `>1`）；均衡化则是算累计占比 `I(k)` 乘 `L-1`，把人挤人的热门灰度级拉开、冷门灰度级合并。",
+              "example": "红榜锚点：`rs_4_1`、`rs_4_2`、`f_hist`、`f_stretch`、`diag-d_stretch`、`tbl-1`（`03 P5, 8–65` / `04 P3` Sentinel-2 / **大纲计算 3 & 4** / `HW2` 注意 `⌊7T+1⌋` 向下取整 / `08 P111` 样题）。判断坑：均衡化是规定化（匹配）成均匀分布的特例（`03 P5`）！"
+            },
+            {
+              "step": "05",
+              "title": "洗掉误差、对齐地球：图像校正（Ch5 · 04_2026.pdf）",
+              "tag": "🔴 英文简答 P107 / 重采样对比",
+              "desc": "**【承上启下】**Ch4 只是让图“好看”，但原始 DN 仍掺杂传感器漂移、大气散射程辐射和太阳高度角变化（辐射失真），且存在卫星姿态/地球曲率导致的挤压扭曲（几何失真）；要做定量对比或叠加 GIS，必须先校正！ **【为什么这么选】**大气校正 3 路线：有大气参数选**辐射传输方程法**；无参数干旱区选 **IAR**、均质 ROI 选**平场域**、有亮暗实测目标选**经验线性**；想纯靠影像自身去程辐射选**暗像素回归法**（`Lb=βLa+α` 减截距 `α`）。重采样 3 路线：定量分类绝不改原 DN 选**最邻近 NN**（1 点、快、锯齿）；平滑简单选**双线性**（4 点、糊边缘）；追求清晰质量高选**三次卷积**（16 点、改原值且慢）。 **【AI白话画面】**`L=Gain×DN+Offset` 像按厂家刻度和零点把任意格子翻译成标准摄氏度；暗像素法像发现纯黑墨水隔着白纱泛白了 `1`，就全图统一减去雾霾 `1`；几何精纠正像把橡皮膜地图钉上 **GCP** 扯平，再问新网格点“该填哪个邻居的值”。",
+              "example": "红榜锚点：`rs_5_1`、`rs_5_2`、`f_rad`、`f_atmos`、`f_gcp`、`tbl-5`（`04 P9, 30–33, 52–63, 76–93` / **`08 P107` 官方中题英答** / `HW3 Slide 10` / `08 P110`）。审计补漏：`G-04` P63 例题（`β=2,α=1`）+ `G-05` 重采样优缺点 + 最少 GCP `(k+1)(k+2)/2`。"
+            },
+            {
+              "step": "06",
+              "title": "换视角榨出隐藏信息：变换与融合（Ch6 · 05-2026.pdf）",
+              "tag": "🔴 论述 P108 / 植被指数计算",
+              "desc": "**【承上启下】**Ch5 校正后的多波段图依然存在三大痛点：空间域里噪声/特征纠缠、多波段高度相关冗余（Ch3 已报警）、“全色清晰黑白 vs 多光谱模糊彩色”两难，因此需用数学变换换坐标系去压缩、提指数、做融合！ **【为什么这么选】**去频域看周期噪声选 **FFT 桥梁**；按本图自适应压缩去噪选 **PCA（K-L 变换，系数随图变）**；面向 Landsat 农作物且跨图可比选 **K-T 缨帽变换（系数固定与图无关）**；定量看植被用 `NDVI`（抵消光照最常用）、高植被防饱和用 `EVI`、有裸土干扰用 `SAVI`；融合选型：**3 波段保色直觉强用 HSI（换 `I`）**，**超过 3 波段想保更多波段用 PCA（换 `PC1`）**。 **【AI白话画面】**FFT 频谱图中心是平均亮度，**条纹方向旋转 90° 垂直**（横百叶窗变竖亮点）；PCA 是量体裁衣（换人重算轴），K-T 是国标均码西装（TM 三轴：亮度/绿度/湿度）；HSI/PCA 融合就是把糊糊彩色画里的“明暗纸 `I`（或总分 `PC1`）”抽出来换成超清黑白素描。",
+              "example": "红榜锚点：`rs_6_1`、`rs_6_2`、`f_vi`（`05 P37–123` / `教材 P161–162` / **大纲计算 1** 勘误 `DVI=NIR-R` / `08 P112` / **`08 P108` 融合论述样题** / `G-06`）。隔离提示：全 9 份 PPT 中 `Brovey` 出现 **0 次**，论述优先写 HSI/PCA！"
+            },
+            {
+              "step": "07",
+              "title": "洗噪点或拉亮边缘：图像滤波（Ch7 · 06-2026.pdf）",
+              "tag": "🔥 录音最长 / 梯度+拉氏+振铃",
+              "desc": "**【承上启下】**影像虽经校正变换，仍可能残留雪花点、黑白坏点、周期条纹或边缘偏软，来到**录音耗时最长、连喊“极其重要”的第 7 章**：在空间域和频率域做**平滑（低通去噪）**与**锐化（高通提边）**。 **【为什么这么选】**高斯噪声选**均值**或**高斯滤波（最优）**；椒盐黑白点必选**中值滤波（极强且保边）**；唯一空间依赖的周期噪声必进**频率域带阻**。一阶锐化：`2×2` 最简选 **Roberts**，扩 `3×3` 等权抗噪选 **Prewitt**，`3×3` 中心邻近 `±2` 加权选 **Sobel**；二阶微分突出突变点（斜坡为 0）选 **Laplacian（`g=f-k∇²f`）**。频域切得太陡的**理想滤波器**会产生明显**{{振铃效应 (ringing)}}**，无明显振铃优选**巴特沃斯**！ **【AI白话画面】**中值滤波像评委去掉最高分和最低分取中间，再毒的 0/255 坏点也混不进来；Sobel 量悬崖坡度时偏心加重正左右/正上下邻居权重（×2）；理想滤波器像急刹车把杯中水晃出圈圈波纹（振铃），巴特沃斯是缓踩刹车。",
+              "example": "红榜锚点：`rs_7_1`、`rs_7_2`、`f_grad`、`f_laplace`、`f_freq`、`diag-d_grads`、`tbl-2/3/5`（`06 P5–85` / **大纲计算 2** / `HW3–4` 注意 `HW3 Slide 9` 勘误 `74/71` / `08 P102–103` 高通 `pass/suppress` 翻转陷阱 / `08 P106` 简答）。"
+            },
+            {
+              "step": "08",
+              "title": "把地物一块块切出来：分割与形态学（Ch8 · 07_2026.pdf）",
+              "tag": "🔴 高空分判断 / 形态学 4 运算",
+              "desc": "**【承上启下】**Ch7 洗净噪点拉亮边缘后，机器手里仍是一堆孤立像素，不知道谁和谁构成同一块屋顶或湖泊；因此第 8 章把图划成**互不相交的区域**提取目标，再用数学形态学 4 运算修去毛刺与空洞。 **【为什么这么选】**先牢记适用对象：**分割适合{{高空间分辨率}}影像（`08 P3` 判断题 `high-spectral` = F！）**。双峰明显用**灰度阈值法**（最简，光照不均换自适应）；边缘清晰连续用**梯度法（检测+连接）**；内部均质重连通选**区域生长法**或**分水岭**。修边选型：去碎屑/断细颈用**腐蚀**，填小洞/连断裂用**膨胀**；保尺寸去白噪点毛刺选**开运算（先腐蚀后膨胀）**，保尺寸填内部黑洞选**闭运算（先膨胀后腐蚀）**。 **【AI白话画面】**分水岭把灰度当山地地形，从低谷往上涨水，快汇合时筑起大坝就是边界；形态学把目标当饼干：**腐蚀**是砂纸磨一圈，**膨胀**是泡牛奶胖一圈，**开运算**先磨掉渣再胖回原大小，**闭运算**先泡平小洞再磨回原大小。",
+              "example": "红榜锚点：`rs_8_1`、`tbl-3`（`07 P6–60` / `08 P2–3` Review / `教材 P222–231` / 大纲简答 8–9 & 论述 2 / 审计 `G-09`）。原件排雷：`07 P58` 开闭运算把 `⊖` 误印为 `⊗`、`教材 P229` 膨胀误印 `⊆ A`。"
+            },
+            {
+              "step": "09",
+              "title": "贴名牌并拿数据验货：分类与精度评价（Ch9 · 08_2026.pdf）",
+              "tag": "🔥 HW5 / 混淆矩阵 / Kappa",
+              "desc": "**【承上启下】**前面 8 章完成了数据入库、去误、增强与切块，最后第 9 章利用分类基本假设（同类光谱空间相似）给每个像元贴上地物类别标签，并立刻用真实样本拉出**混淆矩阵 + Kappa** 验货！ **【为什么这么选】**有无**{{先验知识/训练样本}}**是分水岭：无先验用非监督——类数固定选 **K-Means**，类数动态想自动**合并与分裂**选 **ISODATA**；有先验用监督——最快最简选**平行管道**，样本少选**最小距离**，样本充足正态分布选**最大似然**，高光谱受光照强弱比例影响大必选**光谱角法（SAM，夹角不变）**。验精度不能只看 **OA**（只算对角线），要补 **Kappa**（把错分和漏分也算进来）。 **【AI白话画面】**K-Means 像没班主任名单时在操场插两面旗，学生跑向最近旗、每队原地算新中心重插旗，直到旗一动不动；ISODATA 多了个班主任巡场，把太小太挤队伍合并、太散队伍拆分；SAM 像两把强弱不同但指向相同的手电筒，夹角为 0° 照样认出同一种地物。",
+              "example": "红榜锚点：`rs_9_1`、`rs_9_2`、`f_km`、`f_cm`、`diag-d_kmeans`、`tbl-5`（`08 P5–98` / `HW5` / **大纲计算 5 & 6** / 简答 10–15 含分割 vs 分类 / 审计 `G-07/G-08`）。务必盯死混淆矩阵：**行=分类结果（错分/UA），列=真实数据（漏分/PA）**，以及大纲 P19 勘误（列和 `494`、分子 `483`）！"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "outline",
       "label": "红黑榜与考纲",
       "icon": "🎯",
