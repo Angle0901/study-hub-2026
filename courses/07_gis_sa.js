@@ -10,6 +10,184 @@ window.STUDY_HUB.registerCourse({
     format: "选择 + 判断 + 简答 + 计算 + 综合分析大题"
   },
   tabs: [
+    /* ==================== TAB 0（置顶）：全课脉络 ==================== */
+    {
+      id: "roadmap",
+      label: "全课脉络",
+      icon: "🧭",
+      blocks: [
+        {
+          type: "callout",
+          tone: "info",
+          title: "一句话鸟瞰整门课主线（仅实考第 1–14 讲，15–16 讲已排除）",
+          items: [
+            "**整课主线**：把现实散落的点/线/面/高程数据，先做**体检与可视化** → 翻译成**空间权重矩阵 `W`** → 分叉判别**空间依赖（SAR/SEM）vs 异质性（GWR）** → 分别解决**可达性、点格局、局部聚类热点、连续插值**四大核心问题 → 最后套上**真实路网与地形水文约束**输出决策方案。",
+            "**复习顺序建议**：先花 5 分钟看懂下方全景图与 7 阶段时间轴建立骨架 → 再进 `红黑榜与考纲挖空` 刷 `{{}}` → 最后死磕 `核心公式与手算库` 的 6 大计算题型与 `模拟卷与综合大题`！详版见根目录 `07_GIS空间分析/00B_全课脉络与原理全景.md`。"
+          ]
+        },
+        {
+          type: "customHtml",
+          title: "GIS空间分析 · 全课端到端因果与技术全景图（第 1–14 讲）",
+          html: `<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" style="width:100%;min-width:680px;height:auto;display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;">
+  <defs>
+    <marker id="rm_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="rm_arr_em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- 顶行主干：01 -> 02 -> 03 -->
+  <rect x="18" y="18" width="248" height="92" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="18" y="18" width="248" height="24" rx="10" fill="#059669"/>
+  <rect x="18" y="32" width="248" height="10" fill="#059669"/>
+  <text x="142" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">01 数据体检与探索（第1–3讲 · Lab01）</text>
+  <text x="142" y="61" text-anchor="middle" fill="#064e3b" font-size="11.5" font-weight="600">五问 · 矢量vs栅格 · 4大属性(MAUP)</text>
+  <text x="142" y="80" text-anchor="middle" fill="#065f46" font-size="11">1.5×IQR箱线 · 散点 · Jenks分级 · 3色系</text>
+  <text x="142" y="99" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">★ 红榜：MAUP双效应 / 异常值不盲删</text>
+
+  <line x1="266" y1="64" x2="310" y2="64" stroke="#059669" stroke-width="2.4" marker-end="url(#rm_arr_em)"/>
+  <text x="288" y="56" text-anchor="middle" fill="#64748b" font-size="9.5">需定义邻居</text>
+
+  <rect x="316" y="18" width="248" height="92" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="316" y="18" width="248" height="24" rx="10" fill="#0284c7"/>
+  <rect x="316" y="32" width="248" height="10" fill="#0284c7"/>
+  <text x="440" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">02 空间权重矩阵 W（第4讲 · Lab02/03）</text>
+  <text x="440" y="61" text-anchor="middle" fill="#0c4a6e" font-size="11.5" font-weight="600">Rook/Queen · 阈值/衰减 · KNN</text>
+  <text x="440" y="80" text-anchor="middle" fill="#075985" font-size="11">行标准化 · 空间滞后 W·y · 孤岛3对策</text>
+  <text x="440" y="99" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">★ 必考手算：十字5区域写W+行标准化</text>
+
+  <line x1="564" y1="64" x2="608" y2="64" stroke="#059669" stroke-width="2.4" marker-end="url(#rm_arr_em)"/>
+  <text x="586" y="56" text-anchor="middle" fill="#64748b" font-size="9.5">OLS诊断</text>
+
+  <rect x="614" y="18" width="248" height="92" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="614" y="18" width="248" height="24" rx="10" fill="#d97706"/>
+  <rect x="614" y="32" width="248" height="10" fill="#d97706"/>
+  <text x="738" y="35" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">03 空间建模总分叉（第5讲）</text>
+  <text x="738" y="61" text-anchor="middle" fill="#78350f" font-size="11.5" font-weight="600">依赖性(SAR/SEM) vs 异质性(→GWR)</text>
+  <text x="738" y="80" text-anchor="middle" fill="#92400e" font-size="11">OLS残差Moran's I → Anselin LM检验</text>
+  <text x="738" y="99" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">★ 红榜：SAR直接+间接溢出 / Robust LM</text>
+
+  <!-- 中间分流连线 -->
+  <path d="M 440 110 L 440 132 L 152 132 L 152 152" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#rm_arr)"/>
+  <path d="M 440 110 L 440 152" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#rm_arr)"/>
+  <path d="M 738 110 L 738 152" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#rm_arr)"/>
+  <text x="752" y="138" fill="#64748b" font-size="9.5">异质性→GWR</text>
+
+  <!-- 中行三大核心分析板块：04 / 05 / 06 -->
+  <rect x="18" y="158" width="268" height="122" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <rect x="18" y="158" width="268" height="24" rx="10" fill="#16a34a"/>
+  <rect x="18" y="172" width="268" height="10" fill="#16a34a"/>
+  <text x="152" y="175" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">04 可达性与点格局（第6–7讲）</text>
+  <text x="32" y="201" fill="#14532d" font-size="11" font-weight="700">• 第6讲 可达性：最近距 → 机会累积 → 2SFCA</text>
+  <text x="42" y="218" fill="#b91c1c" font-size="10.2">★ 手算Rj/Ai (P17每千人·P19负号勘误)</text>
+  <text x="32" y="241" fill="#14532d" font-size="11" font-weight="700">• 第7讲 点格局：一阶KDE vs 二阶NNI/K/L</text>
+  <text x="42" y="258" fill="#b91c1c" font-size="10.2">★ 手算NNI (蜂巢2.15) · L(r)零线+999信封</text>
+  <text x="32" y="272" fill="#475569" font-size="9.8">问：够不够用？点在哪密？彼此吸还是排？</text>
+
+  <rect x="306" y="158" width="268" height="122" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="306" y="158" width="268" height="24" rx="10" fill="#dc2626"/>
+  <rect x="306" y="172" width="268" height="10" fill="#dc2626"/>
+  <text x="440" y="175" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">05 自相关、热点与聚类（第8–9讲 · Lab04/05）</text>
+  <text x="320" y="201" fill="#7f1d1d" font-size="11" font-weight="700">• 第8讲 全局I → Moran散点 → LISA 4色</text>
+  <text x="330" y="218" fill="#991b1b" font-size="10.2">★ 手算2×2 I=0 · HH红/LL蓝/HL橙/LH绿</text>
+  <text x="320" y="241" fill="#7f1d1d" font-size="11" font-weight="700">• 第9讲 Gi*热点 · SKATER/Max-P · DBSCAN</text>
+  <text x="330" y="258" fill="#991b1b" font-size="10.2">★ 手算5×5 Gi* · 含己二元W · FDR多重校正</text>
+  <text x="320" y="272" fill="#475569" font-size="9.8">问：聚在哪？有孤岛吗？如何连续分区？</text>
+
+  <rect x="594" y="158" width="268" height="122" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="594" y="158" width="268" height="24" rx="10" fill="#2563eb"/>
+  <rect x="594" y="172" width="268" height="10" fill="#2563eb"/>
+  <text x="728" y="175" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">06 空间插值与GWR（第10–12讲 · Lab08）</text>
+  <text x="608" y="201" fill="#1e3a8a" font-size="11" font-weight="700">• 第10讲 确定性：IDW(牛眼) / 样条 / LOOCV</text>
+  <text x="618" y="218" fill="#b91c1c" font-size="10.2">★ 手算IDW (p=2: 570/21≈27.14) · RMSE</text>
+  <text x="608" y="241" fill="#1e3a8a" font-size="11" font-weight="700">• 第11讲 半变异γ(h) → 普通克里金 OK</text>
+  <text x="618" y="258" fill="#b91c1c" font-size="10.2">★ 块金比25/75% · 去冗余/屏蔽/方差图补测</text>
+  <text x="608" y="272" fill="#1e3a8a" font-size="10.5" font-weight="600">• 第12讲 GWR：自适应双平方+AICc+局部t遮罩</text>
+
+  <!-- 汇流向底行：07 -->
+  <path d="M 152 280 L 152 302 L 440 302 L 440 318" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#rm_arr)"/>
+  <path d="M 440 280 L 440 318" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#rm_arr)"/>
+  <path d="M 728 280 L 728 302 L 440 302 L 440 318" fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#rm_arr)"/>
+  <text x="588" y="297" fill="#64748b" font-size="9.5">叠加上真实路网与地形约束</text>
+
+  <!-- 底行：07 物理约束落地 -->
+  <rect x="40" y="324" width="385" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="232" y="347" text-anchor="middle" fill="#4c1d95" font-size="12.5" font-weight="700">07A 矢量路网约束（第13讲 · Lab06 QNEAT3）</text>
+  <text x="232" y="367" text-anchor="middle" fill="#5b21b6" font-size="11">建网4坑(假立交/单行/禁转/限速) → Dijkstra → 服务区vs缓冲</text>
+  <text x="232" y="385" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">★ 手算6节点Dijkstra · OD矩阵 · 区位分配6目标(Max Coverage)</text>
+
+  <rect x="455" y="324" width="385" height="72" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="647" y="347" text-anchor="middle" fill="#164e63" font-size="12.5" font-weight="700">07B 栅格地形水文约束（第14讲 · Lab07 QGIS）</text>
+  <text x="647" y="367" text-anchor="middle" fill="#155e75" font-size="11">DEM(GIGO 4坑·DSM≠DTM) → 坡度/坡向/水平曲率(反号)</text>
+  <text x="647" y="385" text-anchor="middle" fill="#b91c1c" font-size="10.5" font-weight="700">★ 手算3×3坡度(12.6°) · 填洼 → D8(1..128/0–7) → 汇流&amp;河序</text>
+
+  <!-- 底部收口条 -->
+  <rect x="115" y="403" width="650" height="22" rx="6" fill="#0f766e"/>
+  <text x="440" y="418" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">输出闭环：显著性检验 + 稳健性敏感性 + 规划决策建议（必声明：相关≠因果 · MAUP · 边缘效应低估）</text>
+</svg>
+</div>`
+        },
+        {
+          type: "timeline",
+          title: "全课 7 阶段因果主线与原理白话拆解（第 1 → 14 讲）",
+          subtitle: "点击挖空自测前，先按 01→07 串清“上一环痛点 → 为什么这么选 → 白话原理 → 考点锚点”",
+          steps: [
+            {
+              step: "01",
+              title: "问题锚定、数据体检与探索可视化（第 1–3 讲 · Lab01）",
+              tag: "红榜基础 · MAUP / 分级",
+              desc: "**上一环痛点**：原始空间表格直接套 Excel 算均值或画图，会因空间自相关、异质性与偏态极端值严重误导决策。\n**为什么这么选**：边界精确选**矢量**、连续场选**栅格**；数据右偏忌用等间距，自然聚集簇选 **Jenks 自然断点（最小化类内 SSE）**；箱线图查出异常值绝不盲删，先做三步追问；线性用 Pearson `r`、单调非线性用 Spearman `ρ`。\n**原理白话**：【AI白话画面】像实验一给纽约 55 个次行政区做“入职体检”——先用 `1.5×IQR` 揪出 3 个零租金记录核查筛成 52 区，再换四分位 vs 等间距体验“换把尺子就换张脸”的 **{{MAUP}}**（尺度+区划效应）与分级陷阱。",
+              example: "第2讲 P13–29（四大特殊属性、MAUP 双效应、箱线图 1.5×IQR）；第3讲 P3–23（散点图、4分级策略、3色系）；对应模拟卷单选 1–2、判断 1。"
+            },
+            {
+              step: "02",
+              title: "把地理关系翻译成空间权重矩阵 W（第 4 讲 · Lab02/03）",
+              tag: "必考手算 · 权重心脏",
+              desc: "**上一环痛点**：属性表仍是“瞎子”——电脑只知每个单元的值，不知道谁挨着谁。\n**为什么这么选**：面数据默认优先 **Queen（共边或共点）**；有海岛/孤岛时改用 **{{KNN}}** 或扩大距离阈值（避免行和为 0）；用 **行标准化** 把“邻居总和”拉平为“邻居均值（空间滞后 `W·y`）”，否则邻居多的大区占便宜。\n**原理白话**：【AI白话画面】`W` 就是班里“朋友圈花名册”——Rook 车走边、Queen 后走角；实验三勾选行标准化才把 4 个朋友的话语权各摊成 1/4。千万牢记实验四血泪坑：**经纬度度数别直接当距离算 KNN**（高纬度东西压扁约 1/3，55 区错 32 区）！",
+              example: "第4讲 P12–17（十字 5 区域手写 Rook/Queen 与行标准化，模拟必考！）；孤岛 3 对策；对应原理图 `diag_weights`、单选 3、判断 2。"
+            },
+            {
+              step: "03",
+              title: "空间建模总分叉：依赖性 vs 异质性（第 5 讲）",
+              tag: "简答核心 · SAR / SEM",
+              desc: "**上一环痛点**：有了 `W`，一测普通 OLS 残差却成片抱团——标准误被低估、制造假显著！必须拆清是“邻居值互相拉动”还是“规律各地不同”。\n**为什么这么选**：遵循 **先理论后检验**：先跑 OLS 测残差 Moran's I，再跑 **Anselin LM 检验**——仅 `LM-lag` 显著且有实质传染溢出选 **{{SAR}}**（MLE/IV 并分解直接+间接效应）；仅 `LM-error` 显著或因漏掉空间聚类变量选 **{{SEM}}**；双显看 **`Robust LM`**；若残差成片同号且 `β` 因地而异，分叉去第 12 讲 **GWR**。\n**原理白话**：【AI白话画面】隔壁店爆火带动我也排队（SAR，扔石子涟漪传遍全池）；两家根本不熟只是同蹭了表格里漏写的地铁口（SEM，同病相怜共享误差）。",
+              example: "第5讲 P5–23（OLS 3失效、SAR vs SEM 公式与效应分解、LM 决策树）；对应单选 4、简答 1、综合分析第 2 题前置诊断。"
+            },
+            {
+              step: "04",
+              title: "量度“够不够用”与“纯点怎么排布”（第 6–7 讲）",
+              tag: "必考手算 · 2SFCA / NNI",
+              desc: "**上一环痛点**：业务常问两件事——设施“近”到底“够不够用”（第 6 讲），以及纯事件点“在哪密、是抱团还是互躲”（第 7 讲）。\n**为什么这么选**：可达性中最近距离瞎了容量与选择，机会累积瞎了需求且有断崖 → 必选三要素全齐的 **{{2SFCA}}**（及 **高斯 2SFCA**）；纯点一阶密度趋势看 **KDE（带宽 `h` 主宰）**，二阶单尺度快速摸底用 **{{NNI}}**，嵌套多尺度必看 **Ripley's K / L（拉成 0 水平线）+ 999 次蒙特卡洛信封**。\n**原理白话**：【AI白话画面】2SFCA 先由医院切出“人均面包片厚度 `Rj`”（摊薄），再由居民把自己圈内能摸到的切片叠进餐盘 `Ai`（收拢）；L 函数就像抽 999 副随机洗牌画安全带，冲破上沿就是显著聚集！",
+              example: "第6讲 P16–19（2SFCA 手算，牢记 **P17 实为每千人 0.40**、**P19 高斯核有负号**）；第7讲 P12–19（NNI 蜂巢上限 2.15）；对应 `diag_2sfca`、计算 1 与 2(2)。"
+            },
+            {
+              step: "05",
+              title: "定量锁定聚集、热点与连续分区（第 8–9 讲 · Lab04/05）",
+              tag: "手算+对比 · Moran / Gi* / DBSCAN",
+              desc: "**上一环痛点**：全局 `Moran's I` 把全图压成一个数，存在**不知在哪、正负抵消、掩盖孤岛**三大盲区，必须拆解到局部位置并划分片区。\n**为什么这么选**：样本小或 W 特殊选 **999 次随机化伪 p 值**；既抓聚类又抓孤岛洼地选 **{{LISA}}**（4 色）；只找成片高/低值堆选 **{{Getis-Ord Gi*}}**（事件点须先聚合，且必做 **Bonferroni / FDR 校正**）；指定 `k` 无飞地划片选 **SKATER（MST 切 `k-1` 刀）**，不指定 `k` 给人口下限选 **Max-P**，任意形状抗噪选 **DBSCAN**。\n**原理白话**：【AI白话画面】Moran 散点图斜率就是全局 I；实验五 GeoDa 跑 `Local G*` 记住两铁律——带星号含自身、取消行标准化用二元 W，只涂红热蓝冷不标橙绿孤岛！",
+              example: "第8讲 P6–22（2×2 网格 I=0、四象限、LISA 4色）；第9讲 P7–24（5×5 Gi* Z≈+4.34、DBSCAN 三类点）；对应 `diag_moran_lisa`、单选 7、判断 4–5、简答 2。"
+            },
+            {
+              step: "06",
+              title: "由点推面插值与局部机制建模（第 10–12 讲 · Lab08）",
+              tag: "手算+大题 · IDW / 克里金 / GWR",
+              desc: "**上一环痛点**：只有几十个离散站点却要连续污染/气象面（第 10–11 讲），以及阶段 03 留下的悬念——“回归系数 `β` 随位置怎么变”（第 12 讲）。\n**为什么这么选**：快出图且不越极值选 **IDW**（警惕 `p` 大牛眼效应），光滑选样条（警惕过冲）；站点疏密不均且需误差图指路补测必选 **{{普通克里金 OK}}**（先查半变异函数**块金比 `<25%` 强/`>75%` 白噪声**），统一用 **LOOCV RMSE** 校验；GWR 遇样点不均必配 **自适应带宽（KNN）+ 双平方核 + `AICc` 寻优**。\n**原理白话**：【AI白话画面】IDW 给扎堆小站发重复选票；克里金先用 `γ(h)` 量出亲戚距离，自动**去冗余、屏蔽、允许负权**，还送方差图指出哪片空白该补建站！实验八 GWR 把一个 `β_income` 铺成蓝-白-红地图，但须遮罩 `|t|<1.96` 且严禁直接吹因果。",
+              example: "第10讲 P9（IDW 570/21≈27.1）；第11讲 P9–19（γ=1.52/4.29/8.82、OK 三优势）；第12讲 P4–21（带宽权衡、4边界）；对应计算 2(1)、简答 3–4、综合分析 2。"
+            },
+            {
+              step: "07",
+              title: "贴地现实约束：路网通行与地形水文（第 13–14 讲 · Lab06/07）",
+              tag: "必考手算 · Dijkstra / D8 水文",
+              desc: "**上一环痛点**：前 12 讲多在“平坦透明纸”上量直线，现实却有立交桥、单行线、山坡与洼地。\n**为什么这么选**：真实通行必用 **服务区（而非翻山跨河的 Buffer）**；新建选址省总路程选 **`p-中位数`**、保偏远户底线公平选 **`p-中心`**、限额覆盖最多人选 **{{最大覆盖}}（锁定既有站 Required）**；划流域**只需流向+出口（不必先提河网）**，提河网才走填洼 → D8 → 汇流累积 → 阈值。\n**原理白话**：【AI白话画面】实验六 QNEAT3 步行路网必须防假立交/单行/禁转/限速，**Dijkstra** 像水波涨潮每次锁死当前最小（前提阻抗非负）；实验七 DEM 先防 GIGO（DSM≠DTM、经纬度度莫当米算坡度），填洼把假坑 70 抬到出水口 76，顺最陡箭头数上游贡献格，Strahler **同阶升一级、异阶保高阶**！",
+              example: "第13讲 P6–20（6节点 Dijkstra=8、区位分配 6 目标）；第14讲 P10–19（3×3 坡度 12.6°/Horn 12.9°、曲率反号、D8 经典 1..128 vs QGIS 0–7）；对应 `diag_variogram_d8`、单选 10、计算 3。"
+            }
+          ]
+        }
+      ]
+    },
     /* ==================== TAB 1：红黑榜与考纲挖空 ==================== */
     {
       id: "syllabus",
