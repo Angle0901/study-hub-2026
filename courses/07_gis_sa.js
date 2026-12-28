@@ -222,7 +222,7 @@ window.STUDY_HUB.registerCourse({
         },
         {
           type: "knowledgeList",
-          sections: [
+          chapters: [
             {
               id: "m1_intro_esda",
               title: "模块一｜导论、空间数据属性与 ESDA（第 1–3 讲 · 实验一联动）",
