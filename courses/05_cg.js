@@ -16,6 +16,147 @@ window.STUDY_HUB.registerCourse({
     format: "选择 + 填空 + 简答 + 计算（7大明牌重点）"
   },
   tabs: [
+    /* ==================== TAB 0：全课脉络（置顶全景导航） ==================== */
+    {
+      id: "roadmap",
+      label: "全课脉络",
+      icon: "🧭",
+      blocks: [
+        {
+          type: "callout",
+          tone: "info",
+          title: "一句话鸟瞰整门课主线 & 推荐复习顺序",
+          items: [
+            "**整门课其实只干了一件事**：把冷冰冰的三维数学坐标，沿「**搭系统存像素(1) → 点亮线圆去锯齿(2) → 涂满封闭面积(3) → 二维齐次变换(4) → 三维降维投影(5) → 裁剪窗外废边(6) → 消隐前后遮挡(7)**」这条图形渲染流水线，变成屏幕上一幅无二义性的清晰立体画面！",
+            "**复习顺序建议**：先用本页 3 分钟把 7 环因果串进脑子，再切去「红黑榜与7大明牌」逐条拿下 #1~#7 简答/计算（每章刚好 1 条！），最后用「核心公式与变换矩阵」「核心原理图SVG」「模拟卷与手算特训」闭环验算。特别死守两大口径：**行向量右乘** + **T-B-R-L 编码**！"
+          ]
+        },
+        {
+          type: "customHtml",
+          title: "🗺️ 全课端到端图形渲染流水线全景图（第 1 讲 → 第 7 讲）",
+          html: `<div style="overflow-x:auto;padding:6px 2px 2px;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 265" style="width:100%;min-width:680px;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif;">
+  <defs>
+    <marker id="cgRmArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="968" height="253" rx="14" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1.5"/>
+  <text x="490" y="34" text-anchor="middle" fill="var(--text)" font-size="15" font-weight="800">输入：数学坐标与软硬件系统  →  光栅化 · 填充 · 变换 · 投影 · 裁剪 · 消隐  →  输出：清晰无遮挡屏幕画面</text>
+
+  <!-- 上排：01 -> 02 -> 03 -> 04 -->
+  <rect x="28" y="54" width="208" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="42" y="76" fill="var(--accent)" font-size="11.5" font-weight="800">01 · 第1讲（156页）</text>
+  <text x="42" y="96" fill="var(--text)" font-size="13.5" font-weight="700">图形系统与显示底座</text>
+  <text x="42" y="117" fill="var(--red)" font-size="11" font-weight="700">🔴 #1 组成(5功能/软硬) + 9应用</text>
+
+  <line x1="236" y1="93" x2="262" y2="93" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#cgRmArr)"/>
+
+  <rect x="266" y="54" width="208" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="280" y="76" fill="var(--accent)" font-size="11.5" font-weight="800">02 · 第2讲（113页）</text>
+  <text x="280" y="96" fill="var(--text)" font-size="13.5" font-weight="700">基本图元光栅化</text>
+  <text x="280" y="117" fill="var(--red)" font-size="11" font-weight="700">🔴 #2 DDA直线算法与步进计算</text>
+
+  <line x1="474" y1="93" x2="500" y2="93" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#cgRmArr)"/>
+
+  <rect x="504" y="54" width="208" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="518" y="76" fill="var(--accent)" font-size="11.5" font-weight="800">03 · 第3讲（78页）</text>
+  <text x="518" y="96" fill="var(--text)" font-size="13.5" font-weight="700">多边形与区域填充</text>
+  <text x="518" y="117" fill="var(--red)" font-size="11" font-weight="700">🔴 #3 X扫描线 + 四连通种子</text>
+
+  <line x1="712" y1="93" x2="738" y2="93" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#cgRmArr)"/>
+
+  <rect x="742" y="54" width="208" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="756" y="76" fill="var(--accent)" font-size="11.5" font-weight="800">04 · 第4讲（111页）</text>
+  <text x="756" y="96" fill="var(--text)" font-size="13.5" font-weight="700">二维几何变换与齐次坐标</text>
+  <text x="756" y="117" fill="var(--red)" font-size="11" font-weight="700">🔴 #4 5坐标系/齐次/行右乘矩阵</text>
+
+  <!-- 折返连接线 04 -> 05 -->
+  <path d="M 846 132 L 846 149 L 250 149 L 250 161" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#cgRmArr)"/>
+
+  <!-- 下排：05 -> 06 -> 07 -->
+  <rect x="146" y="165" width="214" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="160" y="187" fill="var(--accent)" font-size="11.5" font-weight="800">05 · 第5讲（100页）</text>
+  <text x="160" y="207" fill="var(--text)" font-size="13.5" font-weight="700">三维变换与投影降维</text>
+  <text x="160" y="228" fill="var(--red)" font-size="11" font-weight="700">🔴 #5 平行投影 vs 透视投影</text>
+
+  <line x1="360" y1="204" x2="386" y2="204" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#cgRmArr)"/>
+
+  <rect x="390" y="165" width="214" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="404" y="187" fill="var(--accent)" font-size="11.5" font-weight="800">06 · 第6讲（83页）</text>
+  <text x="404" y="207" fill="var(--text)" font-size="13.5" font-weight="700">窗口边界图形裁剪</text>
+  <text x="404" y="228" fill="var(--red)" font-size="11" font-weight="700">🔴 #6 Cohen-Sutherland (TBRL)</text>
+
+  <line x1="604" y1="204" x2="630" y2="204" stroke="var(--accent)" stroke-width="2.2" marker-end="url(#cgRmArr)"/>
+
+  <rect x="634" y="165" width="214" height="78" rx="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
+  <text x="648" y="187" fill="var(--accent)" font-size="11.5" font-weight="800">07 · 第7讲（61页）</text>
+  <text x="648" y="207" fill="var(--text)" font-size="13.5" font-weight="700">前后遮挡消隐输出</text>
+  <text x="648" y="228" fill="var(--red)" font-size="11" font-weight="700">🔴 #7 Z-buffer 思想与优缺点</text>
+
+  <text x="908" y="201" text-anchor="middle" fill="var(--green)" font-size="12" font-weight="800">最终输出</text>
+  <text x="908" y="218" text-anchor="middle" fill="var(--text-2)" font-size="10.5">立体真实画面</text>
+</svg>
+</div>`
+        },
+        {
+          type: "timeline",
+          title: "全课 7 环因果链与原理全景（第 1 讲 → 第 7 讲）",
+          subtitle: "每一环都讲清「上一环痛点 → 为什么这么选 → 白话原理 → 考点锚定」，支持挖空联动",
+          steps: [
+            {
+              step: "01",
+              title: "搭台与定规矩：图形系统与显示底座（第 1 讲 · 156页）",
+              tag: "红榜 #1 + 客观高频",
+              desc: "**【承上启下】** 全课起点：先分清 CG/CV/图像处理的数据流向，明确软硬件平台与“像素格子 + 显存位深”底层载体。 **【为什么这么选】** 早期随机扫描无锯齿但复杂图会闪且难填色；现代选**光栅扫描**（刷新恒定 ≥60Hz、易填色），代价是必须做扫描转换并会产生走样（引出第 2 讲！）。真感画面选位图，工程缩放不失真选矢量。 **【原理白话】** 把系统想成数字动画画室：输入(数位板)→计算(建模/变换/消隐)→存储(图形库)→交互(定位拾取)→输出(屏幕/硬拷贝)；显存就像颜料格库，`W×H` 定格数，位深 `b` 定 `{{2^b}}` 种颜色。",
+              example: "锚点：大题 **#1 系统组成(5功能+软硬树)与9大应用**（P53–84，必画 SVG `diag_sys`）；客观必扫 CG/CV/IP、1963《Sketchpad》、60/85Hz、2MB+1024×768=64K色、10种位图/矢量后缀。"
+            },
+            {
+              step: "02",
+              title: "点亮像素骨架：线/圆/椭圆光栅化与反走样（第 2 讲 · 113页）",
+              tag: "红榜 #2 + 计算必考",
+              desc: "**【承上启下】** 上一环定下“屏幕是离散方格纸”，但直线和圆是连续方程——这一环解决怎么在格子里又快又准地点亮像素，并缓解楼梯锯齿。 **【为什么这么选】** 直接法 `y=kx+b` 乘法慢 → **DDA** 把乘变加最直观好写，但有**浮点+取整**误差 → 工程追求极致效率选中点画线（`2d` 消 0.5）或 Bresenham（误差项判别），全程纯整数。圆 **8 对称**算 1/8，椭圆 **4 对称**算 1/4。反走样不硬堆 4 倍分辨率代价，而选**加权区域采样**柔化边缘。 **【原理白话】** DDA 就是“长轴每次稳迈 1 格当老大，短轴加斜率或 `1/k` 再四舍五入点格心”；中点法是拿天平看直线在中点哪边；3×3 加权核把一格拆九宫格，中心话语权 4、十字 2、角 1。",
+              example: "锚点：大题 **#2 DDA 算法原理、填表计算与优缺点**（P11–20，注意 `|k|>1` 切换主轴 y！）；客观必扫中点线/圆公式、圆8/椭圆4对称、2×2分辨率4倍代价、3×3加权核总权 16。"
+            },
+            {
+              step: "03",
+              title: "从线框到实心面：多边形与区域填充（第 3 讲 · 78页）",
+              tag: "红榜 #3 + 简答/填表",
+              desc: "**【承上启下】** 第 2 讲只能画空心轮廓线，实际物体必须涂成实心色块。 **【为什么这么选】** 已知几何**顶点表**选 **X 扫描线填充**（建 `{{NET/AET}}` 利用边连贯性 `x+=1/k` 省掉每行重新求交）；只知**边界色和内部种子点**选**种子填充**（四连通配 **8 连通边界**，工程为防栈溢出改用扫描线种子填充）。 **【原理白话】** X 扫描线像水平直尺从下往上刷墙，奇进偶出配对填色，水平边忽略，山谷尖尖（极值顶点）计 2 次（下闭上开）；四连通种子像往杯里滴墨水，只往上下左右渗透，碰壁或已染就停。",
+              example: "锚点：大题 **#3 X扫描线 5 步 + 顶点计数特例 + 简单四连通种子算法**（P11–36, P56–67，必画 SVG `diag_scan` & `diag_conn`）；模拟题凹五边形 `y=3` 波谷 P4 计 2 个交点。"
+            },
+            {
+              step: "04",
+              title: "动起来并对准屏幕：坐标系、齐次坐标与二维变换（第 4 讲 · 111页）",
+              tag: "红榜 #4 + 矩阵计算",
+              desc: "**【承上启下】** 画出来的静态色块还不能移动、旋转、缩放，也没法从业务坐标搬到屏幕像素——这一环搭起全课统一的齐次矩阵语言（直接服务第 5 讲三维投影！）。 **【为什么这么选】** 普通坐标下缩放旋转是乘法，唯独平移是加法无法连乘；引入 **`{{齐次坐标 [x,y,1]}}`** 后全部统一为 3×3 矩阵乘法，便于复合预乘与 `h=0` 表无穷远点/向量。窗口(WC)与视区(DC)分离则实现设备无关显示。 **【原理白话】** 5 大坐标系像拍电影的 5 把尺子（MC→WC→VC→NDC→DC）；齐次坐标是给点多发 1 号工牌让平移乖乖躺进第三行。本课死守 **行向量右乘**，复合变换像穿衣服 `P·T1·T2` 先做的贴身放左边！",
+              example: "锚点：大题 **#4 5大坐标系 + 齐次坐标原因 + 基本变换矩阵**（P26–84）；防坑：整体比例 `diag(1,1,S)` 在 `S>1` 时缩小，错切 `c=0` 沿 y 方向错切，`sx≠sy` 窗视比例失真。"
+            },
+            {
+              step: "05",
+              title: "三维立体压成二维照片：三维变换与投影（第 5 讲 · 100页）",
+              tag: "红榜 #5 + 简答核心",
+              desc: "**【承上启下】** 把第 4 讲 3×3 顺势扩成 4×4 齐次矩阵处理立体物体（右手定则绕轴旋转），但显示器只有二维，必须用**投影变换**把 3D 场景降维压到投影面。 **【为什么这么选】** 要**尺寸精准、平行永不歪**（工程 CAD 三视图/施工图/正射地图）选视点无穷远的**平行投影**（正投影/斜投影）；要**近大远小、立体逼真**（游戏/影视/VR/建筑漫游）选视点有限远的**透视投影**（一点/二点/三点透视，多一次齐次除法）。 **【原理白话】** 平行投影是大太阳正午的影子，前后一般高；透视投影是你站铁轨中央往远看，两条平行轨收向地平线上的**灭点**。",
+              example: "锚点：大题 **#5 平行投影 vs 透视投影特点、分类与应用场景**（P34–99，必画 SVG `diag_proj`）；原件避坑：第 5 讲 P18 绕 y 轴展开笔误与 P83 一点透视第一列全体漏负号已核正。"
+            },
+            {
+              step: "06",
+              title: "剪掉窗外多余边角：图形与文字裁剪（第 6 讲 · 83页）",
+              tag: "红榜 #6 + 编码求交",
+              desc: "**【承上启下】** 投影后的场景往往远超显示窗口，把窗外图元也拿去光栅化和消隐纯属浪费算力，必须先干净裁剪出窗内可见部分。 **【为什么这么选】** 直线裁剪：大多全可见或全不可见时 **Cohen-Sutherland** 编码最快；怕除法只用加移位选**中点分割**；一般场景效率最高选 **Liang-Barsky**（解不等式，均限矩形窗）。多边形切凸用 S-H，**遇凹多边形防多余假边改用 Weiler-Atherton**。 **【原理白话】** CS 就是井字格 9 区域按 **`{{Top-Bottom-Right-Left}}`** 盖 4 位越界章：`|` 为 0 简取、`&` 非 0 简弃，否则按 `L→R→B→T` 剪一刀重盖章；文字裁剪三精度从粗到细：串→字符→笔划。",
+              example: "锚点：大题 **#6 Cohen-Sutherland 编码规则、步骤与计算**（P9–20，必画 SVG `diag_cs`）；必防陷阱：`code1 & code2 == 0` 仅表示不能简弃，仍可能全在窗外！"
+            },
+            {
+              step: "07",
+              title: "决胜前后遮挡：消隐处理与 Z-buffer（第 7 讲 · 61页）",
+              tag: "红榜 #7 + 流水线终点",
+              desc: "**【承上启下】** 窗口里已站满裁剪后的二维多边形，但全画出来会前后透明产生视觉多义性——最后一环结合视点消除隐藏线与隐藏面。 **【为什么这么选】** 物体空间（Roberts 仅限凸体/光线投射）算量巨大；主流选**图像空间**：画家算法最简单但**循环遮挡必挂**；**Z-buffer** 无需排序、利硬件、通杀贯穿与互压，是现代 GPU 标配（代价是占内存大、无连贯性、像素级）；追求软件最快选**区间扫描线**（逐段测深）；思想经典的分治法选 **Warnock**（四等分+堆栈）。 **【原理白话】** Z-buffer 给每像素备俩抽屉：颜色抽屉涂背景，深度抽屉写极小值；无论谁先上台，谁 `z` 更大（离眼更近）就覆盖俩抽屉，最后留下的全是真前沿！",
+              example: "锚点：大题 **#7 Z-buffer 基本思想与 2 优 3 缺**（P21–29，1973 Ed Catmull）；客观必扫单变量 `zb` + 射线/弧长法、区间扫描线最快、Warnock 分治堆栈与分离包含判定式。"
+            }
+          ]
+        }
+      ]
+    },
     /* ==================== TAB 1：红黑榜与7大明牌 ==================== */
     {
       id: "overview",
