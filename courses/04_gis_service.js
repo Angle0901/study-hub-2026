@@ -11,6 +11,97 @@ window.STUDY_HUB.registerCourse({
   },
   "tabs": [
     {
+      "id": "roadmap",
+      "label": "全课脉络",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "一句话鸟瞰全课主线 & 复习推荐顺序（严格排除不考的录音 4）",
+          "items": [
+            "**整门课只干一件事**：把原本困在单机里的 GIS **搬上网 → 统一跨语言通信 → 分好软件层次 → 选定谁来算 → 管住分布式异构数据 → 打包成 Web/OGC 标准服务 → 装进移动定位终端 → 托管上弹性云端**，最终在 **2 道综合题** 里串成「采集—建模—更新—发布」闭环。",
+            "**推荐刷课顺序**：先花 10 分钟扫完本页全景图与 9 环选型逻辑 → 去 **「✏️ 必画图盲画台」** 攻下 4 张 TOP 1 必画图（CGI / SOA 三角 / OGC 8 层 / 移动 GIS 三层）→ 去 **「📚 一站式考纲与挖空」** 和 **「🃏 3D 闪卡快刷」** 清红榜 → 最后去 **「📝 综合题模板与模拟卷」** 闭卷计时收尾。"
+          ]
+        },
+        {
+          "type": "customHtml",
+          "title": "全课端到端演进与考点锚定全景图（兼容日/夜主题，手机可横向完整查看）",
+          "html": "<svg viewBox=\"0 0 980 410\" width=\"100%\" style=\"width:100%;height:auto;display:block;max-width:980px;margin:0 auto;\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"地理信息服务全课端到端脉络流程图\">\n  <defs>\n    <marker id=\"rmArr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--accent)\" />\n    </marker>\n    <marker id=\"rmArrRed\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--red)\" />\n    </marker>\n  </defs>\n\n  <rect x=\"8\" y=\"8\" width=\"964\" height=\"394\" rx=\"14\" fill=\"var(--surface-2)\" stroke=\"var(--border)\" stroke-width=\"1.5\" />\n  <text x=\"28\" y=\"34\" font-size=\"14\" font-weight=\"bold\" fill=\"var(--text)\">从单机 GIS 到云+移动地理信息服务：9 环端到端因果主线</text>\n  <text x=\"952\" y=\"34\" text-anchor=\"end\" font-size=\"11.5\" fill=\"var(--muted)\">红框 = 必考/必画重点集中环 · 已排除录音4</text>\n\n  <!-- Row 1: 01 -> 02 -> 03 -->\n  <rect x=\"28\" y=\"54\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--accent)\" stroke-width=\"2\" />\n  <rect x=\"40\" y=\"65\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--accent)\" />\n  <text x=\"56\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">01</text>\n  <text x=\"80\" y=\"79\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">搬上网 · 第1章 (S001–S011)</text>\n  <text x=\"40\" y=\"102\" font-size=\"11.5\" fill=\"var(--text-2)\">痛点：单机封闭难共享 → 网络/Web GIS</text>\n  <text x=\"40\" y=\"122\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ S005关系图 · S011 WWW三技术五要素</text>\n\n  <line x1=\"304\" y1=\"96\" x2=\"348\" y2=\"96\" stroke=\"var(--accent)\" stroke-width=\"2.2\" marker-end=\"url(#rmArr)\" />\n\n  <rect x=\"352\" y=\"54\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--red)\" stroke-width=\"2\" />\n  <rect x=\"364\" y=\"65\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--red)\" />\n  <text x=\"380\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">02</text>\n  <text x=\"404\" y=\"79\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">立通信规矩 · 第2章 (S012–S025)</text>\n  <text x=\"364\" y=\"102\" font-size=\"11.5\" fill=\"var(--text-2)\">跨语言跨平台调用：CORBA → SOA → REST</text>\n  <text x=\"364\" y=\"122\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ ORB/IDL/IIOP全称 · RESTful架构风格</text>\n\n  <line x1=\"628\" y1=\"96\" x2=\"672\" y2=\"96\" stroke=\"var(--accent)\" stroke-width=\"2.2\" marker-end=\"url(#rmArr)\" />\n\n  <rect x=\"676\" y=\"54\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--accent)\" stroke-width=\"2\" />\n  <rect x=\"688\" y=\"65\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--accent)\" />\n  <text x=\"704\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">03</text>\n  <text x=\"728\" y=\"79\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">定分层蓝图 · 第3章 (S026–S042)</text>\n  <text x=\"688\" y=\"102\" font-size=\"11.5\" fill=\"var(--text-2)\">构件+关系+约束：C/S · B/S · N层 · 混合</text>\n  <text x=\"688\" y=\"122\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ 三层拆分 · N层B/S · 企业混合模式</text>\n\n  <!-- Connector Row 1 -> Row 2 (right side down and left flow) -->\n  <path d=\"M 814 138 L 814 168\" stroke=\"var(--accent)\" stroke-width=\"2.2\" fill=\"none\" marker-end=\"url(#rmArr)\" />\n\n  <!-- Row 2: 06 <- 05 <- 04 (snake layout for natural causal flow) -->\n  <rect x=\"676\" y=\"172\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--red)\" stroke-width=\"2\" />\n  <rect x=\"688\" y=\"183\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--red)\" />\n  <text x=\"704\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">04</text>\n  <text x=\"728\" y=\"197\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">谁干活计算 · 第4章 (S043–S067)</text>\n  <text x=\"688\" y=\"220\" font-size=\"11.5\" fill=\"var(--text-2)\">服端(CGI/桌面扩展) vs 客端 vs 并重(J2EE)</text>\n  <text x=\"688\" y=\"240\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ CGI必画 · 桌面扩展(考过) · 四维对比</text>\n\n  <line x1=\"676\" y1=\"214\" x2=\"632\" y2=\"214\" stroke=\"var(--accent)\" stroke-width=\"2.2\" marker-end=\"url(#rmArr)\" />\n\n  <rect x=\"352\" y=\"172\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--accent)\" stroke-width=\"2\" />\n  <rect x=\"364\" y=\"183\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--accent)\" />\n  <text x=\"380\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">05</text>\n  <text x=\"404\" y=\"197\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">管库与互通 · 第5章 (S068–S086)</text>\n  <text x=\"364\" y=\"220\" font-size=\"11.5\" fill=\"var(--text-2)\">文件→空间库→分布式库 + GML/OGC共享</text>\n  <text x=\"364\" y=\"240\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ 数据vs库特点 · 互操作4方式 · 事务</text>\n\n  <line x1=\"352\" y1=\"214\" x2=\"308\" y2=\"214\" stroke=\"var(--accent)\" stroke-width=\"2.2\" marker-end=\"url(#rmArr)\" />\n\n  <rect x=\"28\" y=\"172\" width=\"276\" height=\"84\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--red)\" stroke-width=\"2.4\" />\n  <rect x=\"40\" y=\"183\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--red)\" />\n  <text x=\"56\" y=\"197\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">06</text>\n  <text x=\"80\" y=\"197\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">服务化核心 · 第6章 (S087–S123)</text>\n  <text x=\"40\" y=\"220\" font-size=\"11.5\" fill=\"var(--text-2)\">Web服务三角/6层栈 → OGC OWS 8层栈</text>\n  <text x=\"40\" y=\"240\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ 三角图必画 · OGC8层必画 · 用与不用</text>\n\n  <!-- Connector Row 2 -> Row 3 (left side down and right flow) -->\n  <path d=\"M 166 256 L 166 286\" stroke=\"var(--accent)\" stroke-width=\"2.2\" fill=\"none\" marker-end=\"url(#rmArr)\" />\n\n  <!-- Row 3: 07 -> 08 -> 09 -->\n  <rect x=\"28\" y=\"290\" width=\"276\" height=\"86\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--red)\" stroke-width=\"2\" />\n  <rect x=\"40\" y=\"301\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--red)\" />\n  <text x=\"56\" y=\"315\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">07</text>\n  <text x=\"80\" y=\"315\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">移动与定位 · 第7章 (S124–S151)</text>\n  <text x=\"40\" y=\"338\" font-size=\"11.5\" fill=\"var(--text-2)\">无线三层架构 · LBS/VGI · 5大定位技术</text>\n  <text x=\"40\" y=\"358\" font-size=\"11\" fill=\"var(--red)\" font-weight=\"bold\">★ S126必画 · COO/AOA/TOA/TDOA/E-OTD</text>\n\n  <line x1=\"304\" y1=\"333\" x2=\"348\" y2=\"333\" stroke=\"var(--accent)\" stroke-width=\"2.2\" marker-end=\"url(#rmArr)\" />\n\n  <rect x=\"352\" y=\"290\" width=\"276\" height=\"86\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--green)\" stroke-width=\"2\" />\n  <rect x=\"364\" y=\"301\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--green)\" />\n  <text x=\"380\" y=\"315\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">08</text>\n  <text x=\"404\" y=\"315\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">弹性上云 · 云GIS (S152–S158)</text>\n  <text x=\"364\" y=\"338\" font-size=\"11.5\" fill=\"var(--text-2)\">抗高并发弹性伸缩 · 按需付费即拿即用</text>\n  <text x=\"364\" y=\"358\" font-size=\"11\" fill=\"var(--green)\" font-weight=\"bold\">★ 五层框架：硬件→虚拟→调度→管理→服务</text>\n\n  <line x1=\"628\" y1=\"333\" x2=\"672\" y2=\"333\" stroke=\"var(--red)\" stroke-width=\"2.2\" marker-end=\"url(#rmArrRed)\" />\n\n  <rect x=\"676\" y=\"290\" width=\"276\" height=\"86\" rx=\"11\" fill=\"var(--surface)\" stroke=\"var(--amber)\" stroke-width=\"2.2\" />\n  <rect x=\"688\" y=\"301\" width=\"32\" height=\"19\" rx=\"5\" fill=\"var(--amber)\" />\n  <text x=\"704\" y=\"315\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#ffffff\">09</text>\n  <text x=\"728\" y=\"315\" font-size=\"13.5\" font-weight=\"bold\" fill=\"var(--text)\">综合题闭环 · 课堂测试题</text>\n  <text x=\"688\" y=\"338\" font-size=\"11.5\" fill=\"var(--text-2)\">采集→建模→事务更新→WMS/WFS发布</text>\n  <text x=\"688\" y=\"358\" font-size=\"11\" fill=\"var(--amber)\" font-weight=\"bold\">★ 2道期末综合题：GeoServer实战闭环</text>\n</svg><div style=\"font-size:12px;color:var(--muted);text-align:center;margin-top:8px;\">蛇形阅读流向：01 → 02 → 03 → 04 → 05 → 06（全课最大重点章）→ 07 → 08 → 09（期末综合题落点）</div>"
+        },
+        {
+          "type": "timeline",
+          "title": "逐环因果拆解：第 1 章 → 云 GIS → 综合题闭环",
+          "subtitle": "每一环讲清：上一环痛点、为什么这么选、AI 白话画面原理、以及红黑榜与必画图锚点",
+          "steps": [
+            {
+              "step": "01",
+              "title": "第 1 章 网络 GIS 概述（S001–S011）：把单机 GIS 搬上网",
+              "tag": "必画S005 · WWW三技术",
+              "desc": "**承上启下**：传统单机桌面 GIS 数据与算力都困在本地，普通人用不了、异地难共享；本环先借互联网建立共享舞台，但留下“**不同语言写的 GIS 对象怎么互相调用**”的缺口，引出第 2 章。**为什么这么选**：只做浏览器网页看图选 {{Web GIS}}（HTTP/HTTPS 跨平台零安装）；含局域网/城域网/无线网与多类终端的大集合归入 {{Network GIS}}；共享网页靠三大刚需——找地址 {{URL}}、传数据 {{HTTP}}、定格式 {{HTML/XML}}（加服务器与浏览器成五大要素）。**【AI白话画面】** 把广义 GIS 想成大体育馆：桌面 GIS 是封闭单机球场，网络 GIS 是全城直播网，Web GIS 是网页直播间，Mobile GIS 是口袋直播间，交叠处还有以桌面 GIS 为终端的网络 GIS 和嵌入式 GIS。",
+              "example": "[录音1 00:30–02:32] 必画图 `S005`（工作台 `d_s005`）；必背 `S006` 网络 GIS 9 特性与 `S011` WWW 五大要素/三大技术（避坑：`S011` 误拼 `HTPP`、`S004` 误拼 `Scokets`）；模拟卷选择第 1 题直接考 `S003` 网络范围对比。"
+            },
+            {
+              "step": "02",
+              "title": "第 2 章 分布式对象与服务基础（S012–S025）：立跨语言通信规矩",
+              "tag": "CORBA三件套 · RESTful",
+              "desc": "**承上启下**：第 1 环能传网页了，却没法直接跨平台调远端对象方法；本环解决通信语法后，下一环就要规划软件该怎么分层。**为什么这么选**：早期异构对象调用选 **CORBA**（用 {{ORB}} 实现平台无关、用 {{IDL}} 实现语言无关、用 {{IIOP}} 跑 TCP/IP）；但 CORBA 耦合偏紧难穿公网防火墙，遂转向 **SOA / Web Service**（中立接口 + HTTP/XML 松耦合）；嫌 SOAP 套厚重 XML 信封太啰嗦，现代 Web 与移动端改用只靠 HTTP 传资源状态的 {{RESTful}}。**【AI白话画面】** CORBA 就像“联合国跨国翻译总署”：ORB 是总台软件总线（4 种透明机制），IDL 是只写菜名不写炒法的中立菜单，IIOP 是把外交规矩 GIOP 铺到 TCP/IP 网线上；RESTful 直接扔掉厚公文袋，拿网址柜台取放资源。",
+              "example": "[录音1 02:32–06:05] 必背英文全称+中文名+作用：`S012–S016` CORBA/ORB/IDL/IIOP（模拟卷选择第 2 题）；`S022–S024` SOAP/WSDL/UDDI（注 `S024` 与 `S109` 词序差异）；`S025` **RESTful 是架构风格而非协议**（模拟卷名词第 1 题）。"
+            },
+            {
+              "step": "03",
+              "title": "第 3 章 软件与网络 GIS 体系结构（S026–S042）：画系统分层蓝图",
+              "tag": "三要素公式 · N层B/S",
+              "desc": "**承上启下**：通信零件齐了，但界面/逻辑/数据搅一团会“牵一发而动全身”；本环定下分层蓝图后，第 4 章才决定具体用什么代码技术去造。**为什么这么选**：两层 C/S 客户端直连数据库，改驱动/视图/逻辑全贵死，所以升级三层 C/S **把应用服务器和数据库服务器拆开**；内部专业人员处理大数据选 **C/S**，外部大众远程浏览选 **B/S**，企业级首选 **C/S+B/S 混合模式**（防火墙隔离内外网）；为突破三层 B/S 伸缩瓶颈，拆出 {{N 层 B/S}}（现代微服务思想源头，代价是系统开销大）。**【AI白话画面】** 像开医院：两层 C/S 是病人直冲药库翻抽屉；三层加了药房窗口；混合模式是外网病人隔玻璃 B/S 查单保安全，内网医生 C/S 看高清 CT 保飞快。",
+              "example": "[录音2 00:00–03:26] 必背公式 `S027` 软件体系结构 = 构件 + 关系 + 约束（工作台 `f_arch`）；必画/掌握 `S034/S035/S037` 结构对比（`d_cs_bs`）；`S038` N 层 B/S 优点及口头补充“不能提供多种服务器并行”；`S042` 混合模式图是综合题常用底座。"
+            },
+            {
+              "step": "04",
+              "title": "第 4 章 网络 GIS 构造模式（S043–S067）：决定计算放后厨还是餐桌",
+              "tag": "TOP1 CGI · 桌面扩展考过",
+              "desc": "**承上启下**：第 3 章定好了分层，本环拍板“谁来算 GIS”——服务端（瘦客/胖服）、客户端（胖客/瘦服）或并重；造完程序后，第 5 章就来解决海量异构空间数据怎么存、怎么通。**为什么这么选**：最省客户端且跨平台选 {{CGI}}（缺点静态 GIF/JPEG 死图 + 每请求重启新进程并发炸）；嫌慢且全用 Windows 换 **Server API(ISAPI)**（DLL 常驻）或 **ASP**；想直接复用老桌面软件选 **GIS 桌面扩展**（代价每请求开一整个桌面实例极耗资源！）；想提速交互移到客户端——**Plug-in**（预装难更新）、**ActiveX**（绑 Windows/浏览器）、**Java Applet**（跨平台但不能碰本地数据）；追求综合最强且跨平台选并重型 {{J2EE}}。**【AI白话画面】** 地图餐厅：CGI 是现搭灶台拍死照片的临时工；ISAPI 是常驻帮厨；桌面扩展是每来一客重开一家大饭店；Plug-in 是自带锅铲；Applet 是现场发通用电饭煲；J2EE 是前后厨配合拿全场最高分。",
+              "example": "[录音2 04:57–09:31] TOP 1 必画 `S045` CGI 流程图+4 优 5 劣（`d_cgi`，模拟卷简答第 2 题）；老师明说考过 `S053–S054` GIS 桌面扩展（`d_desktop_ext`）；必画 `S059` Java Applet（`d_applet`）；`S064–S067` 四维表必背：总体最好=J2EE，支持本地数据=Plug-in/ActiveX/J2EE（Applet=否，模拟卷选择第 3 题）。"
+            },
+            {
+              "step": "05",
+              "title": "第 5 章 空间数据库与分布式空间数据（S068–S086）：管住并打通多源数据",
+              "tag": "数据vs库特点 · GML/OGC",
+              "desc": "**承上启下**：前面算力与架构有了，但散装文件与部门孤岛让数据“查不动、拼不起”；本环管稳数据底座与互操作方式后，第 6 章就把数据和功能彻底打包成标准网上服务。**为什么这么选**：传统关系库管不了图形图像等复杂对象，必须上 **空间数据库**（基础 4D 库+专题库）；地理数据天生按地域分散（平面二维+垂直多层次），硬搬集中机房易宕机，故用 **分布式空间数据库** 实现物理分布、逻辑整体；异构共享 4 条路：轻量直读选格式转换（DXF/SHP）、跨系统透明访问选 **OGC 倡导的 GIS 数据互操作**、跨平台文本交换选 {{GML}}、广域超大规模选网格与数据网络。**【AI白话画面】** Shapefile 是画卷(.shp)+登记册(.dbf)靠索引(.shx)与标识码钉一起；分布式空间数据是各省仓库里五花八门的土特产（多源/异质/异构），分布式空间数据库是统一调度规矩（地方自治+三种独立性+适当冗余防塌房+原子事务要么全成要么回滚）。",
+              "example": "[录音2 11:59–19:35] 必背 `S073` 空间数据库与 `S077` 空间数据互操作定义（模拟卷名词第 3 题）；必区分 `S075–S076` 数据特点 vs `S080–S081` 数据库 5 特点 + `S079` 4 种共享方式（模拟卷简答第 3 题）；理解 `S078` 5 层互操作模型与 `S085` 数据服务(查元库定位) vs 数据搜索(全站广播)。"
+            },
+            {
+              "step": "06",
+              "title": "第 6 章 Web 服务与空间信息 Web 服务（S087–S123）：全课最大重点章",
+              "tag": "TOP1 三角图 & OGC8层栈",
+              "desc": "**承上启下**：底层数据能管能通了，本环是第 2 章与第 5 章的总合体——把 GIS 能力封成标准“黑箱”Web 服务并叠加 OGC 空间协议；搞定 PC 端标准服务后，第 7 章顺理成章把服务延伸到手机与户外。**为什么这么选**：**用不用 Web 服务？** 需同时重用代码和实时更新数据（如邮编校验）或做门户多应用集成 → **必用**；单机程序（用本地 API/COM）或局域网同构程序（用 DCOM/TCP-RPC）→ **不用**（白费 SOAP 开销）。普通 Web 服务不懂坐标系与地图要素，故叠加 OGC/ISO-TC211/W3C 升级为 **OWS（WMS 出图 / WFS 出矢量 / WCS 出栅格）**。**【AI白话画面】** 三角模型就是外卖平台：饭店（提供者）把菜谱（WSDL）发给黄页（注册库/UDDI），顾客（请求者）查找后直接下单绑定（SOAP/REST）；OGC 8 层协议栈口诀 **“通编格绑，接描发流”**——底通网线（互连），第 5 层开地理服务窗，顶层串自动业务流（互操作）。",
+              "example": "[录音2 19:35–30:04] TOP 1 必画 `S095` 三角图（`d_soa`，模拟卷简答第 4 题）+ `S097` 6 层协议栈（`d_ws_stack`，**最简基础栈 = HTTP + SOAP + WSDL**）+ TOP 1 必画 `S122` OGC 8 层互操作协议栈（`d_ogc_stack`，模拟卷选择第 4 题）；必背 `S110–S112` 用与不用（含 `S112` 备注 DCOM/TCP-RPC）；注意 `S118` 误标与 `S120` 已修正为应用服务。"
+            },
+            {
+              "step": "07",
+              "title": "第 7 章 移动 GIS 与移动地理信息服务（S124–S151）：口袋里的实时定位",
+              "tag": "TOP1 S126 · 5大定位",
+              "desc": "**承上启下**：固定浏览器能调 OGC 服务了，但外业巡检和出行都在路上，断网、电量有限且必须先知道“我在哪”；本环把服务搬上无线终端并攻克定位算法，但若突发全城拥堵高并发仍需第 8 环云端托底。**为什么这么选**：无信号离线作业用狭义移动 GIS，实时联网交互用广义移动 GIS（需与电信运营商合作）；**5 种移动通信网定位怎么选？** 要极速便宜不挑精度选 {{COO}}；郊区稀疏基站选 {{AOA}}（怕多径效应市区难）；有精确时钟同步选 {{TOA}}（3 圆交点，GSM 异步网不可用）；不想改手机且高精度选 {{TDOA}}（3 基站 4 测 2 双曲线）；终端测下行改进异步网选 {{E-OTD}}（`OTD = GTD + RTD`）。**【AI白话画面】** 用“夜里找走丢小猫”秒懂：COO 看猫在哪个小区窝；AOA 俩人拿手电指方向怕墙面回声（多径）；TOA 按秒表画 3 圆极怕表不准；TDOA 只比谁先听到画双曲线不用改猫表；E-OTD 让猫自己听基站广播。",
+              "example": "[录音2 30:04–35:18 & 录音3 00:01] TOP 1 必画 `S126` 移动 GIS 三层图（`d_mobile`，模拟卷简答第 5 题）；必背 `S132–S135` LBS 举例与 VGI（高德众包拥堵，模拟卷名词第 4 题）；必背 `S145–S149` 5 定位技术及 `f_eotd`（**死守 PPT `S149` 原文 RTD 为距离差**，另注规范指同步时钟差；避坑 `S128` PPT 上下行写反！）。"
+            },
+            {
+              "step": "08",
+              "title": "云计算专题：云 GIS（S152–S158，最后实考章）：弹性水电煤底座",
+              "tag": "云GIS优势 · 五层框架",
+              "desc": "**承上启下**：前 7 环搭好了完整功能，但传统自建机房扛不住暴雨/节假日高并发且运维烧钱；本环作为全课最后实考章，把硬件、数据、计算与服务整体推上云端，为第 9 环高并发综合系统托底。**为什么这么选**：面对流量剧烈波动、多部门共享数据、不想自购维护服务器，选云 GIS 最划算——支持按需付费/按流量计费、即拿即用、服务商包运维升级、动态增减 GIS Server 进程与 Mashup 融合。**【AI白话画面】** 从“每家自己打井买水泵”变成“市政自来水厂”——拧开龙头按吨付费，高峰自动加压（负载均衡）。五层楼从底到顶：1 楼机房硬件 → 2 楼切云块虚拟化 → 3 楼任务调度负载均衡（GML 互操作）→ 4 楼刷卡认证计费加防火墙保安 → 5 楼对外营业服务窗口。",
+              "example": "[录音3 01:03–03:37] 必背 `S152–S155` 云 GIS 概念、4 特性（松耦合/可移动/可伸缩/自适应）与优势；掌握 `S156–S158` 五层框架（`d_cloud`，模拟卷综合题第 2 题直接考！）。边界提示：本课程实考到此结束，录音 4 不考。"
+            },
+            {
+              "step": "09",
+              "title": "期末综合题全链闭环（课堂测试题 + 实验一实战落地）",
+              "tag": "2道综合题 · 满分骨架",
+              "desc": "**承上启下**：期末 2 道综合题要求把前 8 环全部串联起来，绝不能跑偏成纯土木施工或纯算法报告，必须站在 **地理信息服务设计师** 视角交出完整闭环方案。**为什么这么选**：架构首选 **C/S+B/S 混合 + 移动 GIS 三层**（强调高并发再叠云 GIS 五层）；获取用“**天（高分 DOM）+ 空（无人机）+ 地（车载/传感器）+ 人（移动终端 + VGI）**”；建模含坐标统一重投影至 {{EPSG:4326}}、识别评级、拓扑路网缓冲与 Dijkstra/VRP 最优路径；更新靠 **数据库事务原子性**，发布用 **GeoServer** 输出 WMS/WMTS（浏览）+ WFS（矢量 GML/GeoJSON）+ RESTful API。**【AI白话画面】** 像“城市道路急救站”：接警定问题 → 无人机+巡检车+市民 VGI 找坑 → 统一坐标系评级划路障算最优维修路线 → 修好拍照事务改库 → GeoServer 立刻刷新地图推给交警和导航。",
+              "example": "[录音3 04:04–05:25] 课堂测试题（道路破损监测/维修规划/数据库更新/路网发布）与模拟卷综合题第 2 题（云+移动暴雨内涝）通用 5 步骨架，详见「📝 综合题模板与模拟卷」；轻度引用实验一 QGIS 重投影 + GeoServer `GetCapabilities`/`GetFeature` 校验最易拿高分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "outline",
       "label": "一站式考纲与挖空",
       "icon": "📚",
